@@ -16,7 +16,7 @@
 
 #include "GlobalNamespace/AudioTimeSyncController.hpp"
 
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 
 using namespace Chroma;
 using namespace GlobalNamespace;

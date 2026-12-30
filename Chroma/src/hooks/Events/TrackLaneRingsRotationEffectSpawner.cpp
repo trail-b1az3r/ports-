@@ -7,7 +7,7 @@
 #include "UnityEngine/Random.hpp"
 #include "UnityEngine/GameObject.hpp"
 #include "UnityEngine/Object.hpp"
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 #include <cstring>
 #include "ChromaController.hpp"
 #include "lighting/ChromaEventData.hpp"

@@ -1,14 +1,14 @@
 #include "NELogger.h"
 #include "VariableMovementHelper.hpp"
-#include "beatsaber-hook/shared/hooking.hpp"
-#include "beatsaber-hook/shared/api.hpp"
-#include "beatsaber-hook/shared/members.hpp"
-#include "beatsaber-hook/shared/types.hpp"
-#include "beatsaber-hook/shared/utils.hpp"
-#include "beatsaber-hook/shared/safeptr.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/listw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/hooking.hpp"
+#include "beatsaber-hook/api.hpp"
+#include "beatsaber-hook/members.hpp"
+#include "beatsaber-hook/types.hpp"
+#include "beatsaber-hook/utils.hpp"
+#include "beatsaber-hook/safeptr.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/listw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 
 #include "GlobalNamespace/SliderController.hpp"
 #include "GlobalNamespace/SliderMovement.hpp"
@@ -20,12 +20,12 @@
 
 #include "NEUtils.hpp"
 #include "Animation/AnimationHelper.h"
-#include "tracks/shared/TimeSourceHelper.h"
+#include "tracks/TimeSourceHelper.h"
 #include "AssociatedData.h"
 #include "NEHooks.h"
 #include "NECaches.h"
 
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 
 using namespace GlobalNamespace;
 using namespace UnityEngine;

@@ -1,8 +1,8 @@
-#include "beatsaber-hook/shared/api.hpp"
-#include "beatsaber-hook/shared/members.hpp"
-#include "beatsaber-hook/shared/types.hpp"
-#include "beatsaber-hook/shared/utils.hpp"
-#include "beatsaber-hook/shared/hooking.hpp"
+#include "beatsaber-hook/api.hpp"
+#include "beatsaber-hook/members.hpp"
+#include "beatsaber-hook/types.hpp"
+#include "beatsaber-hook/utils.hpp"
+#include "beatsaber-hook/hooking.hpp"
 
 #include "GlobalNamespace/BeatmapObjectManager.hpp"
 #include "GlobalNamespace/BeatEffectSpawner.hpp"
@@ -23,14 +23,14 @@
 #include "UnityEngine/Vector3.hpp"
 #include "UnityEngine/Transform.hpp"
 
-#include "tracks/shared/TimeSourceHelper.h"
+#include "tracks/TimeSourceHelper.h"
 
-#include "tracks/shared/Vector.h"
+#include "tracks/Vector.h"
 #include "AssociatedData.h"
 #include "NEHooks.h"
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 
-#include "sombrero/shared/FastColor.hpp"
+#include "sombrero/FastColor.hpp"
 
 using namespace GlobalNamespace;
 using namespace UnityEngine;

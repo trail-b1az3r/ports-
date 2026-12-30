@@ -1,6 +1,6 @@
 #pragma once
 
-#include "paper2_scotland2/shared/paperlog.hpp"
+#include "paper2_scotland2/paperlog.hpp"
 
 class ChromaLogger {
 public:

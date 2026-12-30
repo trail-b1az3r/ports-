@@ -1,14 +1,14 @@
 #include "NELogger.h"
 #include "VariableMovementHelper.hpp"
-#include "beatsaber-hook/shared/hooking.hpp"
-#include "beatsaber-hook/shared/api.hpp"
-#include "beatsaber-hook/shared/members.hpp"
-#include "beatsaber-hook/shared/types.hpp"
-#include "beatsaber-hook/shared/utils.hpp"
-#include "beatsaber-hook/shared/safeptr.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/listw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/hooking.hpp"
+#include "beatsaber-hook/api.hpp"
+#include "beatsaber-hook/members.hpp"
+#include "beatsaber-hook/types.hpp"
+#include "beatsaber-hook/utils.hpp"
+#include "beatsaber-hook/safeptr.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/listw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 
 #include "GlobalNamespace/NoteController.hpp"
 #include "GlobalNamespace/MirroredGameNoteController.hpp"
@@ -33,15 +33,15 @@
 #include "NEUtils.hpp"
 #include "Animation/AnimationHelper.h"
 #include "Animation/ParentObject.h"
-#include "tracks/shared/TimeSourceHelper.h"
+#include "tracks/TimeSourceHelper.h"
 #include "AssociatedData.h"
 #include "NEHooks.h"
 #include "NECaches.h"
 
-#include "custom-json-data/shared/CustomBeatmapData.h"
-#include "custom-json-data/shared/JsonUtils.h"
+#include "custom-json-data/CustomBeatmapData.h"
+#include "custom-json-data/JsonUtils.h"
 
-#include "sombrero/shared/linq_functional.hpp"
+#include "sombrero/linq_functional.hpp"
 #include "GlobalNamespace/BeatmapObjectManager.hpp"
 
 using namespace GlobalNamespace;
@@ -454,7 +454,12 @@ MAKE_HOOK_MATCH(BeatmapObjectManager_Despawn_LinkedNotes,
 }
 
 MAKE_HOOK_MATCH(BurstSliderGameNoteController_ManualUpdate, &BurstSliderGameNoteController::ManualUpdate, void, BurstSliderGameNoteController* self) {
+  // 1.47 moved part of the collider logic from SetBigCuttableColliderSize into this method,
+  // so only replace it when Noodle needs to.
+  if (!Hooks::isNoodleHookEnabled()) return BurstSliderGameNoteController_ManualUpdate(self);
+
   // TRANSPILE
+  // The game inlines NoteController::ManualUpdate here, which would skip our hook on it.
   static auto const* ManualUpdate = i2c::metadata_getter<&NoteController::ManualUpdate>::method_info();
   i2c::run_method<void>(self, ManualUpdate);
   self->SetBigCuttableColliderSize();

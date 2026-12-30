@@ -1,16 +1,16 @@
 #pragma once
 
-#include "beatsaber-hook/shared/rapidjson.hpp"
+#include "beatsaber-hook/rapidjson.hpp"
 
-#include "tracks/shared/Animation/Easings.h"
+#include "tracks/Animation/Easings.h"
 
 #include <functional>
 #include <unordered_map>
 
-#include "sombrero/shared/ColorUtils.hpp"
+#include "sombrero/ColorUtils.hpp"
 
 #include "lighting/LerpType.hpp"
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 
 namespace GlobalNamespace {
 class BasicBeatmapEventData;

@@ -1,8 +1,8 @@
-#include "beatsaber-hook/shared/rapidjson.hpp"
-#include "tracks/shared/Vector.h"
+#include "beatsaber-hook/rapidjson.hpp"
+#include "tracks/Vector.h"
 #include "NELogger.h"
 
-#include "tracks/shared/Json.h"
+#include "tracks/Json.h"
 
 //
 // namespace NEJSON {

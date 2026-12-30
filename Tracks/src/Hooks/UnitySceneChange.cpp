@@ -1,5 +1,5 @@
 #include "THooks.h"
-#include "beatsaber-hook/shared/hooking.hpp"
+#include "beatsaber-hook/hooking.hpp"
 
 #include "Animation/GameObjectTrackController.hpp"
 
@@ -8,7 +8,7 @@
 #include "UnityEngine/SceneManagement/Scene.hpp"
 #include "UnityEngine/SceneManagement/LoadSceneMode.hpp"
 #include "System/Action.hpp"
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 
 using namespace CustomJSONData;
 using namespace GlobalNamespace;

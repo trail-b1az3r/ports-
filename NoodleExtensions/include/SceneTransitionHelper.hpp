@@ -3,11 +3,11 @@
 #include "GlobalNamespace/BeatmapKey.hpp"
 #include "GlobalNamespace/EnvironmentInfoSO.hpp"
 
-#include "songcore/shared/SongCore.hpp"
+#include "songcore/SongCore.hpp"
 
-#include "custom-json-data/shared/JSONWrapper.h"
+#include "custom-json-data/JSONWrapper.h"
 #include "NELogger.h"
-#include "custom-json-data/shared/CustomBeatmapSaveDatav3.h"
+#include "custom-json-data/CustomBeatmapSaveDatav3.h"
 
 
 namespace GlobalNamespace {

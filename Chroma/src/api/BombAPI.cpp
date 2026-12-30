@@ -5,7 +5,7 @@
 #include "GlobalNamespace/ColorType.hpp"
 #include "GlobalNamespace/NoteData.hpp"
 
-#include "conditional-dependencies/shared/main.hpp"
+#include "conditional-dependencies/main.hpp"
 #include "shared/utils.hpp"
 #include "ChromaObjectData.hpp"
 

@@ -219,15 +219,12 @@ Dates are (year/month/day)
 
 ## Building from Source
 
-You'll need [qpm_rust](https://github.com/RedBrumbler/QuestPackageManager-Rust), Powershell, Ninja, and CMake in `PATH`.
-
-You'll also need the latest Android NDK. Create a file called `ndkpath.txt` containing the path to the directly where you extracted the ndk to.
+You'll need [qpm2](https://github.com/QuestPackageManager/QPM.CLI), Powershell, Ninja, and CMake in `PATH`.
 
 ```sh
-qpm-rust restore
-qpm-rust cache legacy-fix
-pwsh ./build.ps1
-pwsh ./createqmod.ps1 noodle_extensions
+qpm2 ndk resolve -d
+qpm2 restore
+qpm2 qmod zip
 ```
 
 ## What still needs to be done?

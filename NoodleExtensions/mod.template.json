@@ -2,15 +2,25 @@
   "_QPVersion": "0.1.1",
   "name": "NoodleExtensions",
   "id": "${mod_id}",
+  "modloader": "Scotland2",
   "author": "StackDoubleFlow",
   "version": "${version}",
   "coverImage": "cover.png",
-  "packageId": "com.beatgames.beatsaber",
-  "packageVersion": "1.45.3_30054",
+  "packageId": "${game_id}",
+  "packageVersion": "${game_version}",
   "description": "This adds a host of new things you can do with your maps. Original mod for PC by Aeroluna. Contributions by Fern and Sc2ad.",
   "modFiles": [],
-  "lateModFiles": ["${binary}"],
-  "dependencies": [],
+  "lateModFiles": ["libnoodleextensions.so"],
+  "dependencies": [
+    {
+      "id": "custom-json-data",
+      "version": "^0.25.0"
+    },
+    {
+      "id": "tracks",
+      "version": "^2.6.0"
+    }
+  ],
   "libraryFiles": [],
   "fileCopies": [],
   "copyExtensions": []

@@ -1,12 +1,12 @@
-#include "tracks/shared/Animation/Track.h"
-#include "tracks/shared/AssociatedData.h"
+#include "tracks/Animation/Track.h"
+#include "tracks/AssociatedData.h"
 #include "Animation/ParentObject.h"
 
-#include "beatsaber-hook/shared/api.hpp"
-#include "beatsaber-hook/shared/members.hpp"
-#include "beatsaber-hook/shared/types.hpp"
-#include "beatsaber-hook/shared/utils.hpp"
-#include "beatsaber-hook/shared/hooking.hpp"
+#include "beatsaber-hook/api.hpp"
+#include "beatsaber-hook/members.hpp"
+#include "beatsaber-hook/types.hpp"
+#include "beatsaber-hook/utils.hpp"
+#include "beatsaber-hook/hooking.hpp"
 
 #include "GlobalNamespace/BeatmapObjectManager.hpp"
 #include "GlobalNamespace/NoteController.hpp"
@@ -14,7 +14,7 @@
 #include "GlobalNamespace/SliderController.hpp"
 
 #include "NEHooks.h"
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 
 using namespace GlobalNamespace;
 

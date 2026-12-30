@@ -1,16 +1,16 @@
 #pragma once
-#include "beatsaber-hook/shared/utils.hpp"
-#include "beatsaber-hook/shared/exceptions.hpp"
-#include "beatsaber-hook/shared/hooking.hpp"
-#include "beatsaber-hook/shared/safeptr.hpp"
-#include "beatsaber-hook/shared/callback.hpp"
-#include "beatsaber-hook/shared/listw.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/utils.hpp"
+#include "beatsaber-hook/exceptions.hpp"
+#include "beatsaber-hook/hooking.hpp"
+#include "beatsaber-hook/safeptr.hpp"
+#include "beatsaber-hook/callback.hpp"
+#include "beatsaber-hook/listw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 
-#include "scotland2/shared/loader.hpp"
+#include "scotland2/loader.hpp"
 
-#include "paper2_scotland2/shared/logger.hpp"
+#include "paper2_scotland2/logger.hpp"
 
 using LogLevel = Paper::LogLevel;
 

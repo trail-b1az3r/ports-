@@ -1,6 +1,6 @@
 #pragma once
-#include "custom-types/shared/types.hpp"
-#include "custom-types/shared/macros.hpp"
+#include "custom-types/types.hpp"
+#include "custom-types/macros.hpp"
 
 #include "GlobalNamespace/BloomFogSO.hpp"
 #include "GlobalNamespace/BloomFogEnvironmentParams.hpp"
@@ -9,8 +9,8 @@
 
 #include "ChromaController.hpp"
 
-#include "tracks/shared/Animation/Track.h"
-#include "tracks/shared/Animation/Easings.h"
+#include "tracks/Animation/Track.h"
+#include "tracks/Animation/Easings.h"
 #include "main.hpp"
 
 

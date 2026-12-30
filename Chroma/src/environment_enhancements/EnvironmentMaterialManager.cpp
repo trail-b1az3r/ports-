@@ -1,4 +1,4 @@
-#include "beatsaber-hook/shared/safeptr.hpp"
+#include "beatsaber-hook/safeptr.hpp"
 #include "environment_enhancements/EnvironmentMaterialManager.hpp"
 
 #include "UnityEngine/AddressableAssets/Addressables.hpp"

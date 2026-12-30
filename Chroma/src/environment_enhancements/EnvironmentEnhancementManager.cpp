@@ -21,14 +21,14 @@
 #include "GlobalNamespace/BeatmapObjectsAvoidance.hpp"
 #include "GlobalNamespace/TrackLaneRing.hpp"
 
-#include "tracks/shared/Animation/GameObjectTrackController.hpp"
-#include "tracks/shared/AssociatedData.h"
-#include "tracks/shared/Animation/PointDefinition.h"
-#include "tracks/shared/Animation/TransformData.hpp"
+#include "tracks/Animation/GameObjectTrackController.hpp"
+#include "tracks/AssociatedData.h"
+#include "tracks/Animation/PointDefinition.h"
+#include "tracks/Animation/TransformData.hpp"
 
-#include "boost-regex/regex/include/boost/regex.hpp"
+#include "boost/regex.hpp"
 
-#include "paper2_scotland2/shared/Profiler.hpp"
+#include "paper2_scotland2/Profiler.hpp"
 
 using namespace Chroma;
 using namespace ChromaUtils;

@@ -4,20 +4,20 @@
 #include <optional>
 #include <unordered_map>
 
-#include "custom-types/shared/types.hpp"
-#include "custom-types/shared/macros.hpp"
+#include "custom-types/types.hpp"
+#include "custom-types/macros.hpp"
 
 #include "UnityEngine/MonoBehaviour.hpp"
 #include "UnityEngine/Color.hpp"
 
 #include "GlobalNamespace/BasicBeatmapEventType.hpp"
 
-#include "beatsaber-hook/shared/rapidjson.hpp"
+#include "beatsaber-hook/rapidjson.hpp"
 
 #include "ChromaEventData.hpp"
 #include "ChromaController.hpp"
 
-#include "tracks/shared/Animation/Easings.h"
+#include "tracks/Animation/Easings.h"
 #include "main.hpp"
 
 namespace Chroma {

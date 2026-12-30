@@ -11,8 +11,8 @@ class ChromaConfig;
 // Third-party includes
 #include "utils/XoshiroCpp.hpp"
 
-#include "custom-types/shared/coroutine.hpp"
-#include "beatsaber-hook/shared/rapidjson.hpp"
+#include "custom-types/coroutine.hpp"
+#include "beatsaber-hook/rapidjson.hpp"
 
 // Forward declarations for Unity/Game types
 namespace GlobalNamespace {

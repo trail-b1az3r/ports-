@@ -1,11 +1,11 @@
-#include "beatsaber-hook/shared/safeptr.hpp"
+#include "beatsaber-hook/safeptr.hpp"
 #pragma once
 
 #include "MaterialsManager.hpp"
 
-#include "custom-types/shared/coroutine.hpp"
+#include "custom-types/coroutine.hpp"
 
-#include "sombrero/shared/linq_functional.hpp"
+#include "sombrero/linq_functional.hpp"
 #include "UnityEngine/SceneManagement/SceneManager.hpp"
 #include "UnityEngine/AsyncOperation.hpp"
 #include "UnityEngine/Resources.hpp"

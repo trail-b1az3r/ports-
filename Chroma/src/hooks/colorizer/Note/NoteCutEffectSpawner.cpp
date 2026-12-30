@@ -2,7 +2,7 @@
 #include "ChromaLogger.hpp"
 #include "ChromaController.hpp"
 
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 #include "GlobalNamespace/NoteCutCoreEffectsSpawner.hpp"
 #include "GlobalNamespace/NoteDebrisSpawner.hpp"
 #include "GlobalNamespace/BombExplosionEffect.hpp"

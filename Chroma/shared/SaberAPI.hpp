@@ -1,15 +1,15 @@
-#include "beatsaber-hook/shared/callback.hpp"
+#include "beatsaber-hook/callback.hpp"
 #pragma once
 
-#include "beatsaber-hook/shared/safeptr.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/listw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/safeptr.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/listw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include "UnityEngine/Color.hpp"
 #include "GlobalNamespace/SaberType.hpp"
 #include "GlobalNamespace/SaberModelContainer.hpp"
 #include "utils.hpp"
-#include "conditional-dependencies/shared/main.hpp"
+#include "conditional-dependencies/main.hpp"
 
 #include <optional>
 #include <functional>

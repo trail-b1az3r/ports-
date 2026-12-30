@@ -5,7 +5,7 @@
 #include "colorizer/Monobehaviours/ChromaParticleEventController.hpp"
 #include "utils/ChromaUtils.hpp"
 
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 #include "GlobalNamespace/ParticleSystemEventEffect.hpp"
 #include "GlobalNamespace/ColorManager.hpp"
 
@@ -13,7 +13,7 @@
 #include "UnityEngine/Object.hpp"
 #include "UnityEngine/GameObject.hpp"
 
-#include "custom-types/shared/coroutine.hpp"
+#include "custom-types/coroutine.hpp"
 
 using namespace CustomJSONData;
 using namespace GlobalNamespace;

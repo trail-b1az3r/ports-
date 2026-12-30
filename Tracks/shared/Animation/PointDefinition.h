@@ -5,11 +5,11 @@
 #include <variant>
 
 #include "../Vector.h"
-#include "beatsaber-hook/shared/rapidjson.hpp"
+#include "beatsaber-hook/rapidjson.hpp"
 #include "Easings.h"
 #include "../Hash.h"
 #include "UnityEngine/Color.hpp"
-#include "beatsaber-hook/shared/rapidjson/include/rapidjson/document.h"
+#include "beatsaber-hook/rapidjson/include/rapidjson/document.h"
 #include "../bindings.h"
 #include "../binding_wrappers.hpp"
 

@@ -17,11 +17,11 @@ class CustomSliderData;
 }
 
 // Third-party includes
-#include "tracks/shared/Animation/Track.h"
-#include "tracks/shared/Animation/PointDefinition.h"
-#include "sombrero/shared/ColorUtils.hpp"
+#include "tracks/Animation/Track.h"
+#include "tracks/Animation/PointDefinition.h"
+#include "sombrero/ColorUtils.hpp"
 
-#include "custom-json-data/shared/JSONWrapper.h"
+#include "custom-json-data/JSONWrapper.h"
 
 namespace Chroma {
 

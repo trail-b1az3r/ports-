@@ -8,8 +8,8 @@
 #include "UnityEngine/GameObject.hpp"
 #include "UnityEngine/Object.hpp"
 #include "UnityEngine/WaitForEndOfFrame.hpp"
-#include "beatsaber-hook/shared/safeptr.hpp"
-#include "custom-types/shared/coroutine.hpp"
+#include "beatsaber-hook/safeptr.hpp"
+#include "custom-types/coroutine.hpp"
 
 #include <stdexcept>
 #include <unordered_map>

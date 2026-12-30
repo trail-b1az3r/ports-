@@ -1,4 +1,4 @@
-#include "beatsaber-hook/shared/safeptr.hpp"
+#include "beatsaber-hook/safeptr.hpp"
 // https://github.com/Kautenja/object-pool/blob/master/include/object_pool.hpp
 
 #pragma once

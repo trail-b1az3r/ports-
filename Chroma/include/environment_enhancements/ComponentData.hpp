@@ -1,4 +1,4 @@
-#include "beatsaber-hook/shared/safeptr.hpp"
+#include "beatsaber-hook/safeptr.hpp"
 #pragma once
 
 #include "GlobalNamespace/TrackLaneRingsManager.hpp"

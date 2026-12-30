@@ -1,4 +1,4 @@
-#include "beatsaber-hook/shared/safeptr.hpp"
+#include "beatsaber-hook/safeptr.hpp"
 #include "ChromaLogger.hpp"
 #include "main.hpp"
 #include "environment_enhancements/ComponentInitializer.hpp"
@@ -37,20 +37,20 @@
 
 #include "Zenject/DiContainer.hpp"
 
-#include "beatsaber-hook/shared/api.hpp"
-#include "beatsaber-hook/shared/members.hpp"
-#include "beatsaber-hook/shared/types.hpp"
-#include "beatsaber-hook/shared/utils.hpp"
+#include "beatsaber-hook/api.hpp"
+#include "beatsaber-hook/members.hpp"
+#include "beatsaber-hook/types.hpp"
+#include "beatsaber-hook/utils.hpp"
 #include "hooks/LightWithIdManager.hpp"
 #include "utils/ChromaUtils.hpp"
 
-#include "tracks/shared/Animation/GameObjectTrackController.hpp"
+#include "tracks/Animation/GameObjectTrackController.hpp"
 
 #include <functional>
 
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 
-#include "sombrero/shared/linq_functional.hpp"
+#include "sombrero/linq_functional.hpp"
 
 
 using namespace GlobalNamespace;

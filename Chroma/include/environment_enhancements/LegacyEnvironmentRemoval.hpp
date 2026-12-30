@@ -1,6 +1,6 @@
 #pragma once
 
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 
 namespace Chroma {
 class LegacyEnvironmentRemoval {

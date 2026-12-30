@@ -1,18 +1,18 @@
-#include "beatsaber-hook/shared/safeptr.hpp"
+#include "beatsaber-hook/safeptr.hpp"
 #pragma once
 
 #include "Chroma.hpp"
 
-#include "sombrero/shared/RandomUtils.hpp"
-#include "sombrero/shared/ColorUtils.hpp"
-#include "sombrero/shared/Vector3Utils.hpp"
-#include "sombrero/shared/QuaternionUtils.hpp"
+#include "sombrero/RandomUtils.hpp"
+#include "sombrero/ColorUtils.hpp"
+#include "sombrero/Vector3Utils.hpp"
+#include "sombrero/QuaternionUtils.hpp"
 
 #include <optional>
 #include <string>
 #include <random>
 
-#include "tracks/shared/Animation/Track.h"
+#include "tracks/Animation/Track.h"
 
 #include "UnityEngine/Mesh.hpp"
 #include "UnityEngine/Transform.hpp"

@@ -1,4 +1,4 @@
-#include "beatsaber-hook/shared/safeptr.hpp"
+#include "beatsaber-hook/safeptr.hpp"
 #include "environment_enhancements/MaterialsManager.hpp"
 #include "Chroma.hpp"
 #include "ChromaLogger.hpp"
@@ -17,8 +17,8 @@
 #include "UnityEngine/WaitForSeconds.hpp"
 #include "UnityEngine/GameObject.hpp"
 #include "UnityEngine/MeshRenderer.hpp"
-#include "custom-types/shared/coroutine.hpp"
-#include "bsml/shared/BSML/SharedCoroutineStarter.hpp"
+#include "custom-types/coroutine.hpp"
+#include "bsml/BSML/SharedCoroutineStarter.hpp"
 
 using namespace Chroma;
 using namespace UnityEngine;

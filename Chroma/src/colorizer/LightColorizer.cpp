@@ -1,6 +1,6 @@
 #include "Chroma.hpp"
 #include "ChromaLogger.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 
 #include "lighting/LightIDTableManager.hpp"
 #include "colorizer/LightColorizer.hpp"

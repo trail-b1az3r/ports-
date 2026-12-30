@@ -3,7 +3,7 @@
 
 #include "colorizer/NoteColorizer.hpp"
 #include "colorizer/SliderColorizer.hpp"
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 
 #include "GlobalNamespace/SliderController.hpp"
 #include "GlobalNamespace/SliderData.hpp"

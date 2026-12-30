@@ -3,16 +3,22 @@
   "_QPVersion": "0.1.1",
   "name": "Tracks",
   "id": "${mod_id}",
+  "modloader": "Scotland2",
   "coverImage": "cover.png",
   "author": "StackDoubleFlow, Fernthedev",
   "version": "${version}",
-  "packageId": "com.beatgames.beatsaber",
-  "packageVersion": "1.45.3_30054",
+  "packageId": "${game_id}",
+  "packageVersion": "${game_version}",
   "description": "Animation for Noodle and Chroma. Requires CustomJSONData. Don't delete",
   "modFiles": [],
-  "dependencies": [],
+  "dependencies": [
+    {
+      "id": "custom-json-data",
+      "version": "^0.25.0"
+    }
+  ],
   "lateModFiles": [
-    "${binary}"
+    "libtracks.so"
   ],
   "libraryFiles": [],
   "fileCopies": [],

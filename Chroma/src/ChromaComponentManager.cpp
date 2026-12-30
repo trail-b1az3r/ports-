@@ -2,12 +2,12 @@
 #include "Chroma.hpp"
 #include "lighting/ChromaFogController.hpp"
 
-#include "tracks/shared/Animation/Track.h"
-#include "tracks/shared/Animation/Easings.h"
-#include "tracks/shared/Animation/PointDefinition.h"
-#include "tracks/shared/StaticHolders.hpp"
-#include "tracks/shared/bindings.h" // Correct include for Functions enum
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "tracks/Animation/Track.h"
+#include "tracks/Animation/Easings.h"
+#include "tracks/Animation/PointDefinition.h"
+#include "tracks/StaticHolders.hpp"
+#include "tracks/bindings.h" // Correct include for Functions enum
+#include "custom-json-data/CustomBeatmapData.h"
 
 #include "UnityEngine/Component.hpp"
 #include "GlobalNamespace/BeatmapCallbacksController.hpp"

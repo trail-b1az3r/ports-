@@ -14,7 +14,7 @@
 #include <string>
 #include <optional>
 
-#include "custom-types/shared/macros.hpp"
+#include "custom-types/macros.hpp"
 
 
 namespace Chroma {

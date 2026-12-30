@@ -1,7 +1,7 @@
 #pragma once
 
-#include "custom-types/shared/macros.hpp"
-#include "beatsaber-hook/shared/rapidjson.hpp"
+#include "custom-types/macros.hpp"
+#include "beatsaber-hook/rapidjson.hpp"
 
 #include "BeatmapSaveDataVersion2_6_0AndEarlier/BeatmapSaveData.hpp"
 #include "BeatmapSaveDataVersion2_6_0AndEarlier/SpecialEventKeywordFiltersData.hpp"

@@ -4,16 +4,16 @@
 #include <cstdlib>
 
 // Third-party library includes
-#include "beatsaber-hook/shared/rapidjson.hpp"
-#include "beatsaber-hook/shared/utils.hpp" // Required for ChromaLogger
-#include "beatsaber-hook/shared/config.hpp"
-#include "beatsaber-hook/shared/api.hpp"
-#include "bsml/shared/BSML.hpp"
-#include "bsml/shared/BSML/GameplaySetup/MenuType.hpp"
-#include "bsml/shared/BSML/SharedCoroutineStarter.hpp"
-#include "bsml/shared/BSML/MainThreadScheduler.hpp"
-#include "custom-types/shared/register.hpp"
-#include "songcore/shared/Capabilities.hpp"
+#include "beatsaber-hook/rapidjson.hpp"
+#include "beatsaber-hook/utils.hpp" // Required for ChromaLogger
+#include "beatsaber-hook/config.hpp"
+#include "beatsaber-hook/api.hpp"
+#include "bsml/BSML.hpp"
+#include "bsml/BSML/GameplaySetup/MenuType.hpp"
+#include "bsml/BSML/SharedCoroutineStarter.hpp"
+#include "bsml/BSML/MainThreadScheduler.hpp"
+#include "custom-types/register.hpp"
+#include "songcore/Capabilities.hpp"
 
 // Project-specific includes
 #include "Chroma.hpp"

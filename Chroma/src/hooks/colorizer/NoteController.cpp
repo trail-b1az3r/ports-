@@ -6,7 +6,7 @@
 
 #include "GlobalNamespace/ColorManager.hpp"
 #include "GlobalNamespace/MultiplayerConnectedPlayerObstacleController.hpp"
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 
 #include "GlobalNamespace/BombNoteController.hpp"
 #include "GlobalNamespace/NoteController.hpp"

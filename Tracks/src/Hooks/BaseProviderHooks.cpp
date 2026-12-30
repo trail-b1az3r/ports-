@@ -1,9 +1,9 @@
-#include "beatsaber-hook/shared/safeptr.hpp"
+#include "beatsaber-hook/safeptr.hpp"
 #include "AssociatedData.h"
 #include "THooks.h"
 #include "TLogger.h"
-#include "beatsaber-hook/shared/hooking.hpp"
-#include "custom-types/shared/delegate.hpp"
+#include "beatsaber-hook/hooking.hpp"
+#include "custom-types/delegate.hpp"
 #include "Zenject/DiContainer.hpp"
 
 #include "Animation/GameObjectTrackController.hpp"

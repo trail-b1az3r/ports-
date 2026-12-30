@@ -9,9 +9,9 @@ namespace CustomJSONData {
 class CustomEventData;
 }
 
-#include "tracks/shared/AssociatedData.h"
-#include "tracks/shared/Animation/Track.h"
-#include "custom-json-data/shared/CustomEventData.h"
+#include "tracks/AssociatedData.h"
+#include "tracks/Animation/Track.h"
+#include "custom-json-data/CustomEventData.h"
 
 // Custom events, not Beatmap Events
 namespace ChromaEvents {

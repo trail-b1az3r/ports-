@@ -1,13 +1,13 @@
 #pragma once
 
-#include "custom-json-data/shared/JSONWrapper.h"
-#include "custom-json-data/shared/CustomEventData.h"
+#include "custom-json-data/JSONWrapper.h"
+#include "custom-json-data/CustomEventData.h"
 
-#include "tracks/shared/Vector.h"
+#include "tracks/Vector.h"
 
-#include "tracks/shared/Animation/Track.h"
-#include "tracks/shared/AssociatedData.h"
-#include "tracks/shared/Animation/TransformData.hpp"
+#include "tracks/Animation/Track.h"
+#include "tracks/AssociatedData.h"
+#include "tracks/Animation/TransformData.hpp"
 
 #include <optional>
 

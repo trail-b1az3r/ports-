@@ -5,8 +5,8 @@
 #include "VList.h"
 #include "JsonUtils.h"
 
-#include "cpp-semver/shared/cpp-semver.hpp"
-#include "paper2_scotland2/shared/Profiler.hpp"
+#include "cpp-semver/cpp-semver.hpp"
+#include "paper2_scotland2/Profiler.hpp"
 
 using namespace GlobalNamespace;
 using namespace BeatmapSaveDataVersion2_6_0AndEarlier;

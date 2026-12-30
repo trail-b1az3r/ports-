@@ -2,7 +2,7 @@
 #include "ChromaController.hpp"
 
 #include "colorizer/BombColorizer.hpp"
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 #include "utils/ChromaUtils.hpp"
 
 #include "ChromaObjectData.hpp"

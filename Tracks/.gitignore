@@ -22,3 +22,10 @@ extern/
 *.log
 
 profiling/*
+
+# QPM2
+qpm.settings.json
+toolchain.json
+*.qpkg
+!cmake/qpm2.cmake
+!CMakeLists.txt

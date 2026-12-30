@@ -8,7 +8,7 @@
 
 #include "UnityEngine/Resources.hpp"
 
-#include "custom-types/shared/coroutine.hpp"
+#include "custom-types/coroutine.hpp"
 
 using namespace GlobalNamespace;
 

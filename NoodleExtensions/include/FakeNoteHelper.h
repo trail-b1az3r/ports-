@@ -1,7 +1,7 @@
 #pragma once
 
 #include <vector>
-#include "custom-json-data/shared/VList.h"
+#include "custom-json-data/VList.h"
 
 namespace GlobalNamespace {
 class NoteController;

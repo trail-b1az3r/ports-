@@ -48,23 +48,23 @@
 #include "System/Reflection/MemberInfo.hpp"
 #include "System/Collections/Generic/InsertionBehavior.hpp"
 
-#include "beatsaber-hook/shared/listw.hpp"
-#include "beatsaber-hook/shared/hooking.hpp"
-#include "beatsaber-hook/shared/rapidjson.hpp"
+#include "beatsaber-hook/listw.hpp"
+#include "beatsaber-hook/hooking.hpp"
+#include "beatsaber-hook/rapidjson.hpp"
 // for rapidjson error parsing
-#include "beatsaber-hook/shared/rapidjson/include/rapidjson/error/en.h"
+#include "beatsaber-hook/rapidjson/include/rapidjson/error/en.h"
 
-#include "cpp-semver/shared/cpp-semver.hpp"
+#include "cpp-semver/cpp-semver.hpp"
 
-#include "paper2_scotland2/shared/Profiler.hpp"
+#include "paper2_scotland2/Profiler.hpp"
 
-#include "sombrero/shared/linq_functional.hpp"
-#include "sombrero/shared/Vector2Utils.hpp"
-#include "sombrero/shared/Vector3Utils.hpp"
+#include "sombrero/linq_functional.hpp"
+#include "sombrero/Vector2Utils.hpp"
+#include "sombrero/Vector3Utils.hpp"
 
-#include "custom-types/shared/register.hpp"
+#include "custom-types/register.hpp"
 
-#include "songcore/shared/CustomJSONData.hpp"
+#include "songcore/CustomJSONData.hpp"
 
 #include "JSONWrapper.h"
 #include "CustomBeatmapSaveDatav2.h"

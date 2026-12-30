@@ -1,5 +1,5 @@
 #pragma once
-#include "beatsaber-hook/shared/callback.hpp"
+#include "beatsaber-hook/callback.hpp"
 
 #include "UnityEngine/GameObject.hpp"
 #include "UnityEngine/MonoBehaviour.hpp"
@@ -11,8 +11,8 @@
 #include <vector>
 #include <string>
 #include <optional>
-#include "custom-types/shared/types.hpp"
-#include "custom-types/shared/macros.hpp"
+#include "custom-types/types.hpp"
+#include "custom-types/macros.hpp"
 
 namespace Tracks {
 struct GameObjectTrackControllerData {

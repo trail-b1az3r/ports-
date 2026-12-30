@@ -3,9 +3,9 @@
 #include "HMUI/ViewController.hpp"
 
 
-#include "custom-types/shared/macros.hpp"
+#include "custom-types/macros.hpp"
 
-#include "bsml/shared/macros.hpp"
+#include "bsml/macros.hpp"
 
 DECLARE_CLASS_CODEGEN(Chroma, ModifierViewController, HMUI::ViewController) {
 

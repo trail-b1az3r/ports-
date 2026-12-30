@@ -5,17 +5,17 @@
 #include "UnityEngine/Quaternion.hpp"
 #include "UnityEngine/Vector3.hpp"
 
-#include "beatsaber-hook/shared/hooking.hpp"
-#include "custom-json-data/shared/CustomBeatmapData.h"
-#include "custom-json-data/shared/CustomEventData.h"
-#include "custom-types/shared/register.hpp"
+#include "beatsaber-hook/hooking.hpp"
+#include "custom-json-data/CustomBeatmapData.h"
+#include "custom-json-data/CustomEventData.h"
+#include "custom-types/register.hpp"
 
 #include "Animation/ParentObject.h"
 #include "Animation/PlayerTrack.h"
 #include "AssociatedData.h"
 #include "NELogger.h"
-#include "tracks/shared/TimeSourceHelper.h"
-#include "tracks/shared/Vector.h"
+#include "tracks/TimeSourceHelper.h"
+#include "tracks/Vector.h"
 #include "NEHooks.h"
 
 using namespace Events;

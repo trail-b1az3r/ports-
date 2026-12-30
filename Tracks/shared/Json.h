@@ -1,10 +1,10 @@
 #pragma once
-#include "custom-json-data/shared/JsonUtils.h"
+#include "custom-json-data/JsonUtils.h"
 
 // #pragma once
 
 // #include <optional>
-// #include "beatsaber-hook/shared/rapidjson.hpp"
+// #include "beatsaber-hook/rapidjson.hpp"
 // #include "Vector.h"
 // #include "TLogger.h"
 

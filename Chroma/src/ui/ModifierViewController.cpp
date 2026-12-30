@@ -6,7 +6,7 @@
 #include "UnityEngine/Sprite.hpp"
 
 #include "UnityEngine/Transform.hpp"
-#include "bsml/shared/BSML.hpp"
+#include "bsml/BSML.hpp"
 #include "main.hpp"
 #include "assets.hpp"
 

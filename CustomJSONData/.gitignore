@@ -67,3 +67,10 @@ extern.cmake
 
 # QMOD Schema
 mod.json.schema
+
+# QPM2
+qpm.settings.json
+toolchain.json
+*.qpkg
+!cmake/qpm2.cmake
+!CMakeLists.txt

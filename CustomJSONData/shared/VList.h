@@ -1,6 +1,6 @@
 #pragma once
 #include "System/Collections/Generic/List_1.hpp"
-#include "beatsaber-hook/shared/listw.hpp"
+#include "beatsaber-hook/listw.hpp"
 
 namespace CustomJSONData {
 /// ListW::val is no longer public in beatsaber-hook 9; this returns the underlying List_1 pointer.

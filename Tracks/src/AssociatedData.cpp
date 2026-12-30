@@ -3,7 +3,7 @@
 #include "Animation/PointDefinition.h"
 #include "Animation/Track.h"
 #include "bindings.h"
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 #include "TLogger.h"
 #include "sv/small_vector.h"
 

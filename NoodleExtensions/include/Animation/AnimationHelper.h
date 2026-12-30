@@ -1,9 +1,9 @@
 #pragma once
-#include "beatsaber-hook/shared/rapidjson.hpp"
+#include "beatsaber-hook/rapidjson.hpp"
 
-#include "tracks/shared/Animation/Track.h"
+#include "tracks/Animation/Track.h"
 
-#include "tracks/shared/Animation/Animation.h"
+#include "tracks/Animation/Animation.h"
 #include "AssociatedData.h"
 #include "NECaches.h"
 

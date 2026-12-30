@@ -6,9 +6,9 @@
 #include "GlobalNamespace/NoteData.hpp"
 #include "GlobalNamespace/BeatmapObjectSpawnController.hpp"
 
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 
-#include "tracks/shared/Vector.h"
+#include "tracks/Vector.h"
 #include "NECaches.h"
 
 using namespace GlobalNamespace;

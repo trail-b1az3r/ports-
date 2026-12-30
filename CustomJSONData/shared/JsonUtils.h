@@ -3,16 +3,16 @@
 #include <functional>
 #include <optional>
 
-#include "sombrero/shared/FastVector3.hpp"
-#include "sombrero/shared/FastVector2.hpp"
-#include "sombrero/shared/FastQuaternion.hpp"
-#include "sombrero/shared/FastColor.hpp"
+#include "sombrero/FastVector3.hpp"
+#include "sombrero/FastVector2.hpp"
+#include "sombrero/FastQuaternion.hpp"
+#include "sombrero/FastColor.hpp"
 
 #ifndef RAPIDJSON_NEON
 #define RAPIDJSON_NEON
 #endif
 
-#include "beatsaber-hook/shared/rapidjson.hpp"
+#include "beatsaber-hook/rapidjson.hpp"
 #include "CJDLogger.h"
 
 namespace NEJSON {

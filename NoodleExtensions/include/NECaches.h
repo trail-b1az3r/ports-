@@ -1,4 +1,4 @@
-#include "beatsaber-hook/shared/safeptr.hpp"
+#include "beatsaber-hook/safeptr.hpp"
 #pragma once
 #include "GlobalNamespace/BeatmapObjectSpawnMovementData.hpp"
 #include "GlobalNamespace/BeatmapObjectSpawnController.hpp"
@@ -6,8 +6,8 @@
 #include "GlobalNamespace/VariableMovementDataProvider.hpp"
 #include "Zenject/DiContainer.hpp"
 #include "NEObjectPool.hpp"
-#include "sombrero/shared/ColorUtils.hpp"
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "sombrero/ColorUtils.hpp"
+#include "custom-json-data/CustomBeatmapData.h"
 #include <memory>
 
 #pragma once

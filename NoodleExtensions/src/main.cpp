@@ -1,4 +1,4 @@
-#include "scotland2/shared/loader.hpp"
+#include "scotland2/loader.hpp"
 
 #include "NEConfig.h"
 #include "NEHooks.h"

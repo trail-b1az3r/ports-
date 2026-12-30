@@ -5,9 +5,9 @@
 #include "UnityEngine/Vector3.hpp"
 #include "UnityEngine/Vector4.hpp"
 
-#include "sombrero/shared/Vector2Utils.hpp"
-#include "sombrero/shared/Vector3Utils.hpp"
-#include "sombrero/shared/QuaternionUtils.hpp"
+#include "sombrero/Vector2Utils.hpp"
+#include "sombrero/Vector3Utils.hpp"
+#include "sombrero/QuaternionUtils.hpp"
 
 namespace NEVector {
 

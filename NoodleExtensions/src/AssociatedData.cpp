@@ -1,8 +1,8 @@
 #include "AssociatedData.h"
 
 #include <utility>
-#include "custom-json-data/shared/CustomBeatmapData.h"
-#include "tracks/shared/Animation/Animation.h"
+#include "custom-json-data/CustomBeatmapData.h"
+#include "tracks/Animation/Animation.h"
 #include "NEJSON.h"
 
 #include "Constants.hpp"

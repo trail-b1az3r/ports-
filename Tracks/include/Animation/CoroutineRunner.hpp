@@ -3,7 +3,7 @@
 #include "GlobalNamespace/BeatmapCallbacksController.hpp"
 #include "GlobalNamespace/BpmController.hpp"
 #include "UnityEngine/MonoBehaviour.hpp"
-#include "custom-types/shared/macros.hpp"
+#include "custom-types/macros.hpp"
 
 DECLARE_CLASS_CODEGEN(Tracks, CoroutineRunner, UnityEngine::MonoBehaviour) {
   // A managed field keeps the controller alive and can be cleared at teardown,

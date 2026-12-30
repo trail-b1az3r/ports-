@@ -5,8 +5,8 @@
 #include "Animation/Track.h"
 #include "Animation/Easings.h"
 #include "TLogger.h"
-#include "custom-json-data/shared/CJDLogger.h"
-#include "sombrero/shared/HSBColor.hpp"
+#include "custom-json-data/CJDLogger.h"
+#include "sombrero/HSBColor.hpp"
 #include "bindings.h"
 
 using namespace NEVector;

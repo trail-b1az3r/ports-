@@ -1,8 +1,8 @@
 
 #include "NELogger.h"
 
-#include "beatsaber-hook/shared/rapidjson/include/rapidjson/prettywriter.h"
-#include "beatsaber-hook/shared/rapidjson/include/rapidjson/stringbuffer.h"
+#include "beatsaber-hook/rapidjson/include/rapidjson/prettywriter.h"
+#include "beatsaber-hook/rapidjson/include/rapidjson/stringbuffer.h"
 
 #include <unwind.h>
 #include <cxxabi.h>

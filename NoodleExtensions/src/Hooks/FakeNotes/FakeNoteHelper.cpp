@@ -3,14 +3,14 @@
 #include "GlobalNamespace/NoteController.hpp"
 #include "GlobalNamespace/ObstacleController.hpp"
 
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 
 #include "NELogger.h"
 #include "AssociatedData.h"
 
 #include "System/Collections/Generic/List_1.hpp"
 #include "System/Collections/Generic/IList_1.hpp"
-#include "custom-json-data/shared/VList.h"
+#include "custom-json-data/VList.h"
 
 using namespace GlobalNamespace;
 

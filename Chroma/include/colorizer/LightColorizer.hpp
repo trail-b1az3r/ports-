@@ -1,13 +1,13 @@
-#include "beatsaber-hook/shared/safeptr.hpp"
+#include "beatsaber-hook/safeptr.hpp"
 #pragma once
 
 #include "main.hpp"
 #include "Chroma.hpp"
 #include "lighting/ChromaLightSwitchEventEffect.hpp"
 
-#include "sombrero/shared/ColorUtils.hpp"
+#include "sombrero/ColorUtils.hpp"
 
-#include "custom-types/shared/macros.hpp"
+#include "custom-types/macros.hpp"
 
 #include "GlobalNamespace/SimpleColorSO.hpp"
 #include "GlobalNamespace/LightWithIdManager.hpp"

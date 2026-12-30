@@ -1,16 +1,16 @@
 #include "VariableMovementHelper.hpp"
-#include "beatsaber-hook/shared/api.hpp"
-#include "beatsaber-hook/shared/members.hpp"
-#include "beatsaber-hook/shared/types.hpp"
-#include "beatsaber-hook/shared/utils.hpp"
-#include "beatsaber-hook/shared/hooking.hpp"
+#include "beatsaber-hook/api.hpp"
+#include "beatsaber-hook/members.hpp"
+#include "beatsaber-hook/types.hpp"
+#include "beatsaber-hook/utils.hpp"
+#include "beatsaber-hook/hooking.hpp"
 
 #include "GlobalNamespace/NoteFloorMovement.hpp"
 #include "UnityEngine/Transform.hpp"
 #include "System/Action.hpp"
 
 #include "Animation/AnimationHelper.h"
-#include "tracks/shared/TimeSourceHelper.h"
+#include "tracks/TimeSourceHelper.h"
 #include "NEHooks.h"
 #include "NELogger.h"
 

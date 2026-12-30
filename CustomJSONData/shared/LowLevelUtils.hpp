@@ -1,6 +1,6 @@
 #pragma once
 
-#include "beatsaber-hook/shared/utils.hpp"
+#include "beatsaber-hook/utils.hpp"
 
 /// Collection of methods that are intended to be low level performance optimizations for
 /// niche use cases

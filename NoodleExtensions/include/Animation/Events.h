@@ -1,6 +1,6 @@
 #pragma once
 #include "NELogger.h"
-#include "tracks/shared/Animation/PointDefinition.h"
+#include "tracks/Animation/PointDefinition.h"
 
 namespace NEEvents {
 

@@ -6,56 +6,68 @@
   "modloader": "Scotland2",
   "author": "Aeroluna",
   "porter": "FernTheDev, nyamimi~(Kaitlyn), Catsacode, Futurmapper",
-  "version": "2.10.2",
+  "version": "2.11.0",
   "packageId": "com.beatgames.beatsaber",
-  "packageVersion": "1.45.3_30054",
+  "packageVersion": "1.47.0_38915",
   "description": "Colors!",
   "coverImage": "cover.png",
   "dependencies": [
     {
-      "version": "^9.3.0",
-      "id": "beatsaber-hook",
-      "downloadIfMissing": "https://github.com/QuestPackageManager/beatsaber-hook/releases/download/v9.3.0/beatsaber-hook.qmod"
-    },
-    {
-      "version": "^0.21.2",
-      "id": "custom-types",
-      "downloadIfMissing": "https://github.com/QuestPackageManager/Il2CppQuestTypePatching/releases/download/v0.21.2/CustomTypes.qmod"
-    },
-    {
-      "version": "^0.6.5",
-      "id": "bsml",
-      "downloadIfMissing": "https://github.com/bsq-ports/Quest-BSML/releases/download/v0.6.5/BSML.qmod"
-    },
-    {
-      "version": "^1.3.5",
-      "id": "songcore",
-      "downloadIfMissing": "https://github.com/raineaeternal/Quest-SongCore/releases/download/v1.3.5/SongCore.qmod"
-    },
-    {
-      "version": "^4.8.0",
-      "id": "paper2_scotland2",
-      "downloadIfMissing": "https://github.com/Fernthedev/paperlog/releases/download/v4.8.0/paper2_scotland2.qmod"
-    },
-    {
-      "version": "^1.2.1",
-      "id": "flamingo",
-      "downloadIfMissing": "https://github.com/QuestPackageManager/Flamingo/releases/download/v1.3.0/flamingo.qmod"
-    },
-    {
       "version": "^0.25.0",
+      "id": "custom-json-data"
+    },
+    {
+      "version": "^2.6.0",
+      "id": "tracks"
+    },
+    {
+      "version": "^1.1.1",
+      "id": "custom-types",
+      "downloadIfMissing": "https://github.com/QuestPackageManager/Il2CppQuestTypePatching/releases/download/v1.1.1/CustomTypes.qmod",
+      "required": true
+    },
+    {
+      "version": "^1.4.1",
+      "id": "songcore",
+      "downloadIfMissing": "https://github.com/raineaeternal/Quest-SongCore/releases/download/v1.4.1/SongCore.qmod",
+      "required": true
+    },
+    {
+      "version": "^1.3.4",
+      "id": "flamingo",
+      "downloadIfMissing": "https://github.com/QuestPackageManager/Flamingo/releases/download/v1.3.4/flamingo.qmod",
+      "required": true
+    },
+    {
+      "version": "^0.27.1",
       "id": "reflectcpp",
-      "downloadIfMissing": "https://github.com/kodenamekrak/reflectcpp-qpm/releases/download/v0.25.0/reflectcpp.qmod"
+      "downloadIfMissing": "https://github.com/kodenamekrak/reflectcpp-qpm/releases/download/v0.27.1/reflectcpp.qmod",
+      "required": true
+    },
+    {
+      "version": "^4.9.0",
+      "id": "paper2_scotland2",
+      "downloadIfMissing": "https://github.com/Fernthedev/paperlog/releases/download/v4.9.0/paper2_scotland2.qmod",
+      "required": true
+    },
+    {
+      "version": "^0.7.1",
+      "id": "bsml",
+      "downloadIfMissing": "https://github.com/bsq-ports/Quest-BSML/releases/download/v0.7.1/BSML.qmod",
+      "required": true
+    },
+    {
+      "version": "^10.1.0",
+      "id": "beatsaber-hook",
+      "downloadIfMissing": "https://github.com/QuestPackageManager/beatsaber-hook/releases/download/v10.1.0/beatsaber-hook.qmod",
+      "required": true
     }
   ],
   "modFiles": [],
   "lateModFiles": [
     "libchroma.so"
   ],
-  "libraryFiles": [
-    "libtracks.so",
-    "libcustom-json-data.so"
-  ],
+  "libraryFiles": [],
   "fileCopies": [],
   "copyExtensions": []
 }

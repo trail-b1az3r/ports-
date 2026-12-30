@@ -1,7 +1,7 @@
 #include "LightAPI.hpp"
 #include "colorizer/LightColorizer.hpp"
 
-#include "conditional-dependencies/shared/main.hpp"
+#include "conditional-dependencies/main.hpp"
 #include "shared/utils.hpp"
 
 using namespace Chroma;

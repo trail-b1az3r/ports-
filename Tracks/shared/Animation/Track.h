@@ -10,10 +10,10 @@
 #include "PointDefinition.h"
 #include "UnityEngine/GameObject.hpp"
 
-#include "beatsaber-hook/shared/safeptr.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/listw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/safeptr.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/listw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 
 #include <chrono>
 

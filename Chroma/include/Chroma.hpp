@@ -2,7 +2,7 @@
 
 #include "main.hpp"
 #include "ChromaHooks.hpp"
-#include "tracks/shared/AssociatedData.h"
+#include "tracks/AssociatedData.h"
 
 #include <string_view>
 

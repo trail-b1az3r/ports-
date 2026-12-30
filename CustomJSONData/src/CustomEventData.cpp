@@ -7,7 +7,7 @@
 
 #include "CustomJSONDataHooks.h"
 
-#include "beatsaber-hook/shared/utils.hpp"
+#include "beatsaber-hook/utils.hpp"
 
 #include "GlobalNamespace/CallbacksInTime.hpp"
 #include "GlobalNamespace/BeatmapCallbacksController.hpp"

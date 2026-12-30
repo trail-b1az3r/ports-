@@ -3,7 +3,7 @@
 #include "colorizer/LightColorizer.hpp"
 #include "hooks/LightWithIdManager.hpp"
 
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 
 #include <algorithm>
 

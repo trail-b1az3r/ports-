@@ -1,8 +1,8 @@
 #pragma once
 
-#include "scotland2/shared/loader.hpp"
+#include "scotland2/loader.hpp"
 #include "utils.hpp"
-#include "conditional-dependencies/shared/main.hpp"
+#include "conditional-dependencies/main.hpp"
 
 namespace Chroma {
 class CoreAPI {
