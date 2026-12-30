@@ -1,10 +1,10 @@
 #include "AssociatedData.h"
 #include "GlobalNamespace/BeatmapCharacteristicExtensions.hpp"
-#include "beatsaber-hook/shared/api.hpp"
-#include "beatsaber-hook/shared/members.hpp"
-#include "beatsaber-hook/shared/types.hpp"
-#include "beatsaber-hook/shared/utils.hpp"
-#include "beatsaber-hook/shared/hooking.hpp"
+#include "beatsaber-hook/api.hpp"
+#include "beatsaber-hook/members.hpp"
+#include "beatsaber-hook/types.hpp"
+#include "beatsaber-hook/utils.hpp"
+#include "beatsaber-hook/hooking.hpp"
 
 #include "GlobalNamespace/PlayerTransforms.hpp"
 #include "UnityEngine/Vector3.hpp"
@@ -15,7 +15,7 @@
 #include "NEHooks.h"
 #include "Animation/PlayerTrack.h"
 
-#include "tracks/shared/Vector.h"
+#include "tracks/Vector.h"
 #include <optional>
 
 using namespace GlobalNamespace;

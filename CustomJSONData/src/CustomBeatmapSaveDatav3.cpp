@@ -15,10 +15,10 @@
 #include "GlobalNamespace/BeatmapDataSortedListForTypeAndIds_1.hpp"
 #include "GlobalNamespace/LightTranslationBeatmapEventDataBox.hpp"
 
-#include "cpp-semver/shared/cpp-semver.hpp"
+#include "cpp-semver/cpp-semver.hpp"
 #include "GlobalNamespace/NoteLineLayer.hpp"
 #include "GlobalNamespace/EaseType.hpp"
-#include "paper2_scotland2/shared/Profiler.hpp"
+#include "paper2_scotland2/Profiler.hpp"
 
 #include <numeric>
 #include <type_traits>

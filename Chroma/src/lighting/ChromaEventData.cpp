@@ -4,7 +4,7 @@
 #include "GlobalNamespace/BeatmapData.hpp"
 #include "System/Collections/Generic/List_1.hpp"
 
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 
 #include "utils/ChromaUtils.hpp"
 

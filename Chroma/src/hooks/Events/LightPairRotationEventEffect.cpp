@@ -5,7 +5,7 @@
 #include "utils/ChromaUtils.hpp"
 #include "lighting/ChromaEventData.hpp"
 
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 
 #include "GlobalNamespace/BeatmapEventData.hpp"
 #include "GlobalNamespace/BasicBeatmapEventType.hpp"

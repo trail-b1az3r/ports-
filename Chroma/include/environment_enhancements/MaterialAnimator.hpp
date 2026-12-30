@@ -4,7 +4,7 @@
 
 #include "UnityEngine/MonoBehaviour.hpp"
 
-#include "custom-types/shared/macros.hpp"
+#include "custom-types/macros.hpp"
 
 DECLARE_CLASS_CODEGEN(Chroma, MaterialAnimator, UnityEngine::MonoBehaviour) {
 public:

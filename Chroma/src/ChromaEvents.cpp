@@ -10,11 +10,11 @@
 #include "GlobalNamespace/BeatmapData.hpp"
 #include "GlobalNamespace/BeatmapCallbacksController.hpp"
 
-#include "custom-json-data/shared/CustomBeatmapData.h"
-#include "custom-json-data/shared/CustomEventData.h"
-#include "tracks/shared/TimeSourceHelper.h"
-#include "tracks/shared/Vector.h"
-#include "tracks/shared/Json.h"
+#include "custom-json-data/CustomBeatmapData.h"
+#include "custom-json-data/CustomEventData.h"
+#include "tracks/TimeSourceHelper.h"
+#include "tracks/Vector.h"
+#include "tracks/Json.h"
 
 using namespace GlobalNamespace;
 using namespace NEVector;

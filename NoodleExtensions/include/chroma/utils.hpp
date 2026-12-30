@@ -1,7 +1,7 @@
 #pragma once
 
 #include "UnityEngine/Color.hpp"
-#include "sombrero/shared/ColorUtils.hpp"
+#include "sombrero/ColorUtils.hpp"
 
 #define CHROMA_ID "chroma"
 

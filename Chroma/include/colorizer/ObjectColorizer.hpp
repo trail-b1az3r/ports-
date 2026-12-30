@@ -3,7 +3,7 @@
 #include <concepts>
 #include <optional>
 
-#include "sombrero/shared/ColorUtils.hpp"
+#include "sombrero/ColorUtils.hpp"
 
 namespace Chroma {
 

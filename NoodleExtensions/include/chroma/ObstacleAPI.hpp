@@ -1,8 +1,8 @@
-#include "beatsaber-hook/shared/callback.hpp"
+#include "beatsaber-hook/callback.hpp"
 #pragma once
 
 #include "UnityEngine/Color.hpp"
-#include "conditional-dependencies/shared/main.hpp"
+#include "conditional-dependencies/main.hpp"
 #include "utils.hpp"
 
 #include "GlobalNamespace/ObstacleController.hpp"

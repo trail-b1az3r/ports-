@@ -1,13 +1,13 @@
-#include "beatsaber-hook/shared/safeptr.hpp"
+#include "beatsaber-hook/safeptr.hpp"
 #pragma once
 
 #include <unordered_map>
 #include <unordered_set>
 #include <string>
 
-#include "beatsaber-hook/shared/rapidjson.hpp"
+#include "beatsaber-hook/rapidjson.hpp"
 #include "GameObjectInfo.hpp"
-#include "sombrero/shared/FastColor.hpp"
+#include "sombrero/FastColor.hpp"
 
 #include "UnityEngine/Material.hpp"
 #include "GlobalNamespace/TubeBloomPrePassLight.hpp"

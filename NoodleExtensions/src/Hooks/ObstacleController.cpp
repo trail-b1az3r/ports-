@@ -1,10 +1,10 @@
-#include "beatsaber-hook/shared/safeptr.hpp"
+#include "beatsaber-hook/safeptr.hpp"
 #include "NELogger.h"
-#include "beatsaber-hook/shared/hooking.hpp"
-#include "beatsaber-hook/shared/api.hpp"
-#include "beatsaber-hook/shared/members.hpp"
-#include "beatsaber-hook/shared/types.hpp"
-#include "beatsaber-hook/shared/utils.hpp"
+#include "beatsaber-hook/hooking.hpp"
+#include "beatsaber-hook/api.hpp"
+#include "beatsaber-hook/members.hpp"
+#include "beatsaber-hook/types.hpp"
+#include "beatsaber-hook/utils.hpp"
 
 #include "System/Action_1.hpp"
 #include "System/Action_2.hpp"
@@ -31,13 +31,13 @@
 #include "NECaches.h"
 #include "VariableMovementHelper.hpp"
 
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 
-#include "tracks/shared/AssociatedData.h"
-#include "tracks/shared/TimeSourceHelper.h"
+#include "tracks/AssociatedData.h"
+#include "tracks/TimeSourceHelper.h"
 
 #define ID "Noodle"
-#include "chroma/shared/ObstacleAPI.hpp"
+#include "chroma/ObstacleAPI.hpp"
 #undef ID
 
 using namespace GlobalNamespace;
@@ -510,7 +510,7 @@ MAKE_HOOK_MATCH(ParametricBoxFakeGlowController_Refresh, &GlobalNamespace::Param
   ParametricBoxFakeGlowController_Refresh(self);
 }
 
-// #include "beatsaber-hook/shared/binary.hpp"
+// #include "beatsaber-hook/binary.hpp"
 // MAKE_HOOK(Object_New, nullptr, Il2CppObject *, Il2CppClass *klass) {
 //     if (test && klass && klass->name && klass->namespaze) {
 //         NELogger::Logger.info("Allocating a {}.{}", klass->namespaze, klass->name);

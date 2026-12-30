@@ -1,4 +1,4 @@
-#include "tracks/shared/VariableMovementHelper.hpp"
+#include "tracks/VariableMovementHelper.hpp"
 
 #include "GlobalNamespace/VariableMovementDataProvider.hpp"
 

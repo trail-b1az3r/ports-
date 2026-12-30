@@ -1,17 +1,17 @@
 #pragma once
-#include "tracks/shared/Animation/Track.h"
+#include "tracks/Animation/Track.h"
 #include "UnityEngine/Transform.hpp"
 #include "UnityEngine/MonoBehaviour.hpp"
-#include "custom-types/shared/macros.hpp"
+#include "custom-types/macros.hpp"
 #include "NELogger.h"
 
-#include "beatsaber-hook/shared/safeptr.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/listw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/safeptr.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/listw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 
 #include "GlobalNamespace/PauseController.hpp"
-#include "tracks/shared/Animation/GameObjectTrackController.hpp"
+#include "tracks/Animation/GameObjectTrackController.hpp"
 #include <unordered_map>
 
 enum struct PlayerTrackObject;

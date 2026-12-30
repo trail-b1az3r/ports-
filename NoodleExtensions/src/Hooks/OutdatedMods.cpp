@@ -1,17 +1,17 @@
-#include "beatsaber-hook/shared/hooking.hpp"
-#include "beatsaber-hook/shared/api.hpp"
-#include "beatsaber-hook/shared/members.hpp"
-#include "beatsaber-hook/shared/types.hpp"
-#include "beatsaber-hook/shared/utils.hpp"
+#include "beatsaber-hook/hooking.hpp"
+#include "beatsaber-hook/api.hpp"
+#include "beatsaber-hook/members.hpp"
+#include "beatsaber-hook/types.hpp"
+#include "beatsaber-hook/utils.hpp"
 
 #include "NEHooks.h"
 
-#include "custom-types/shared/coroutine.hpp"
+#include "custom-types/coroutine.hpp"
 
-#include "sombrero/shared/Vector2Utils.hpp"
-#include "sombrero/shared/Vector3Utils.hpp"
+#include "sombrero/Vector2Utils.hpp"
+#include "sombrero/Vector3Utils.hpp"
 
-#include "cpp-semver/shared/cpp-semver.hpp"
+#include "cpp-semver/cpp-semver.hpp"
 
 #include "GlobalNamespace/MainFlowCoordinator.hpp"
 

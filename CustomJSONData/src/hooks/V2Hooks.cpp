@@ -33,13 +33,13 @@
 
 #include "UnityEngine/JsonUtility.hpp"
 
-#include "beatsaber-hook/shared/listw.hpp"
-#include "beatsaber-hook/shared/hooking.hpp"
-#include "beatsaber-hook/shared/rapidjson.hpp"
+#include "beatsaber-hook/listw.hpp"
+#include "beatsaber-hook/hooking.hpp"
+#include "beatsaber-hook/rapidjson.hpp"
 // for rapidjson error parsing
-#include "beatsaber-hook/shared/rapidjson/include/rapidjson/error/en.h"
+#include "beatsaber-hook/rapidjson/include/rapidjson/error/en.h"
 
-#include "cpp-semver/shared/cpp-semver.hpp"
+#include "cpp-semver/cpp-semver.hpp"
 
 #include "CustomBeatmapSaveDatav2.h"
 #include "CustomBeatmapData.h"
@@ -48,7 +48,7 @@
 #include "CustomJSONDataHooks.h"
 #include "CJDLogger.h"
 #include "VList.h"
-#include "paper2_scotland2/shared/Profiler.hpp"
+#include "paper2_scotland2/Profiler.hpp"
 
 using namespace System;
 using namespace System::Collections::Generic;

@@ -5,12 +5,12 @@
 #include <vector>
 #include <optional>
 
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 
-#include "custom-types/shared/types.hpp"
-#include "custom-types/shared/macros.hpp"
-#include "custom-types/shared/register.hpp"
-#include "custom-types/shared/coroutine.hpp"
+#include "custom-types/types.hpp"
+#include "custom-types/macros.hpp"
+#include "custom-types/register.hpp"
+#include "custom-types/coroutine.hpp"
 
 #include "GlobalNamespace/ObstacleDissolve.hpp"
 

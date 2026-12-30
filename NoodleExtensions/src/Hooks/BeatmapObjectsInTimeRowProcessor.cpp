@@ -1,5 +1,5 @@
-#include "beatsaber-hook/shared/hooking.hpp"
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "beatsaber-hook/hooking.hpp"
+#include "custom-json-data/CustomBeatmapData.h"
 
 #include "GlobalNamespace/BeatmapObjectsInTimeRowProcessor.hpp"
 #include "GlobalNamespace/StaticBeatmapObjectSpawnMovementData.hpp"
@@ -8,10 +8,10 @@
 
 #include "AssociatedData.h"
 #include "NEHooks.h"
-#include "custom-json-data/shared/VList.h"
+#include "custom-json-data/VList.h"
 
 #include "NEUtils.hpp"
-#include "tracks/shared/Json.h"
+#include "tracks/Json.h"
 
 #include "Constants.hpp"
 

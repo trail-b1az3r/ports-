@@ -3,7 +3,7 @@
 
 #include "colorizer/ObstacleColorizer.hpp"
 #include "GlobalNamespace/ColorManager.hpp"
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 #include "GlobalNamespace/ObstacleController.hpp"
 #include "GlobalNamespace/MultiplayerConnectedPlayerObstacleController.hpp"
 #include "GlobalNamespace/VariableMovementDataProvider.hpp"

@@ -1,8 +1,8 @@
-#include "beatsaber-hook/shared/safeptr.hpp"
+#include "beatsaber-hook/safeptr.hpp"
 #pragma once
 
 #include "Animation/PlayerTrack.h"
-#include "custom-types/shared/macros.hpp"
+#include "custom-types/macros.hpp"
 #include "GlobalNamespace/IVariableMovementDataProvider.hpp"
 #include "GlobalNamespace/VariableMovementDataProvider.hpp"
 #include "GlobalNamespace/BeatmapObjectData.hpp"

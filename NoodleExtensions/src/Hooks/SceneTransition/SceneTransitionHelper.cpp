@@ -1,9 +1,9 @@
-#include "beatsaber-hook/shared/api.hpp"
-#include "beatsaber-hook/shared/members.hpp"
-#include "beatsaber-hook/shared/types.hpp"
-#include "beatsaber-hook/shared/utils.hpp"
-#include "custom-json-data/shared/CustomBeatmapData.h"
-#include "beatsaber-hook/shared/hooking.hpp"
+#include "beatsaber-hook/api.hpp"
+#include "beatsaber-hook/members.hpp"
+#include "beatsaber-hook/types.hpp"
+#include "beatsaber-hook/utils.hpp"
+#include "custom-json-data/CustomBeatmapData.h"
+#include "beatsaber-hook/hooking.hpp"
 
 #include "GlobalNamespace/StandardLevelScenesTransitionSetupData.hpp"
 #include "GlobalNamespace/BeatmapLineData.hpp"
@@ -11,7 +11,7 @@
 #include "GlobalNamespace/BeatmapCharacteristicExtensions.hpp"
 
 #include "Animation/ParentObject.h"
-#include "tracks/shared/Animation/PointDefinition.h"
+#include "tracks/Animation/PointDefinition.h"
 #include "AssociatedData.h"
 #include "NECaches.h"
 #include "NEConfig.h"
@@ -19,18 +19,18 @@
 #include "NEHooks.h"
 #include "SceneTransitionHelper.hpp"
 
-#include "songcore/shared/SongCore.hpp"
+#include "songcore/SongCore.hpp"
 
 // // needed to compile, idk why
 // #define ID "Noodle"
-// #include "conditional-dependencies/shared/main.hpp"
+// #include "conditional-dependencies/main.hpp"
 
-// #include "qosmetics-api/shared/WallAPI.hpp"
-// #include "qosmetics-api/shared/NoteAPI.hpp"
+// #include "qosmetics-api/WallAPI.hpp"
+// #include "qosmetics-api/NoteAPI.hpp"
 
 // #undef ID
 
-#include "custom-json-data/shared/CustomBeatmapSaveDatav3.h"
+#include "custom-json-data/CustomBeatmapSaveDatav3.h"
 
 using namespace NoodleExtensions;
 using namespace GlobalNamespace;

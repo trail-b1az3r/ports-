@@ -3,7 +3,7 @@
 #include <string_view>
 #include <vector>
 
-#include "beatsaber-hook/shared/rapidjson.hpp"
+#include "beatsaber-hook/rapidjson.hpp"
 
 #include "CJDLogger.h"
 
@@ -11,7 +11,7 @@
 #include "misc/BeatmapFieldUtils.hpp"
 
 // for rapidjson error parsing
-#include "beatsaber-hook/shared/rapidjson/include/rapidjson/error/en.h"
+#include "beatsaber-hook/rapidjson/include/rapidjson/error/en.h"
 
 namespace CustomJSONData {
 

@@ -1,6 +1,6 @@
 #pragma once
-#include "beatsaber-hook/shared/utils.hpp"
-#include "custom-json-data/shared/CJDLogger.h"
+#include "beatsaber-hook/utils.hpp"
+#include "custom-json-data/CJDLogger.h"
 
 class TLogger {
 public:

@@ -1,7 +1,7 @@
 #pragma once
 
-#include "custom-types/shared/macros.hpp"
-#include "beatsaber-hook/shared/rapidjson.hpp"
+#include "custom-types/macros.hpp"
+#include "beatsaber-hook/rapidjson.hpp"
 
 #include "BeatmapSaveDataVersion3/ColorNoteData.hpp"
 #include "BeatmapSaveDataVersion3/BurstSliderData.hpp"
@@ -40,7 +40,7 @@
 #include "CustomEventData.h"
 #include "CJDLogger.h"
 #include "JSONWrapper.h"
-#include "songcore/shared/CustomJSONData.hpp"
+#include "songcore/CustomJSONData.hpp"
 
 namespace CustomJSONData::v2 {
 class CustomBeatmapSaveData;

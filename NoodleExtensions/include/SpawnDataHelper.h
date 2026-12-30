@@ -2,7 +2,7 @@
 
 #include <optional>
 
-#include "tracks/shared/Vector.h"
+#include "tracks/Vector.h"
 
 #include "GlobalNamespace/BeatmapObjectSpawnController.hpp"
 #include "GlobalNamespace/NoteLineLayer.hpp"
@@ -15,7 +15,7 @@
 #include "GlobalNamespace/NoteData.hpp"
 #include "GlobalNamespace/BeatmapObjectSpawnController.hpp"
 
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 #include "NECaches.h"
 
 namespace GlobalNamespace {

@@ -5,7 +5,7 @@
 #define REMOVE_ID_CRHOMA
 #endif
 
-#include "conditional-dependencies/shared/main.hpp"
+#include "conditional-dependencies/main.hpp"
 
 #ifdef REMOVE_ID_CRHOMA
 #undef ID
@@ -13,7 +13,7 @@
 #endif
 
 #include "UnityEngine/Color.hpp"
-#include "sombrero/shared/ColorUtils.hpp"
+#include "sombrero/ColorUtils.hpp"
 
 #define CHROMA_ID "chroma"
 

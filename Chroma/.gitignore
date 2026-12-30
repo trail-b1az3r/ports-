@@ -136,3 +136,10 @@ perf.data
 *.qmod
 extern.cmake
 qpm_defines.cmake
+
+# QPM2
+qpm.settings.json
+toolchain.json
+*.qpkg
+!cmake/qpm2.cmake
+!CMakeLists.txt

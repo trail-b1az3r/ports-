@@ -1,9 +1,9 @@
 #include "NELogger.h"
-#include "beatsaber-hook/shared/api.hpp"
-#include "beatsaber-hook/shared/members.hpp"
-#include "beatsaber-hook/shared/types.hpp"
-#include "beatsaber-hook/shared/utils.hpp"
-#include "beatsaber-hook/shared/hooking.hpp"
+#include "beatsaber-hook/api.hpp"
+#include "beatsaber-hook/members.hpp"
+#include "beatsaber-hook/types.hpp"
+#include "beatsaber-hook/utils.hpp"
+#include "beatsaber-hook/hooking.hpp"
 
 #include "UnityEngine/Bounds.hpp"
 #include "UnityEngine/Transform.hpp"
@@ -14,13 +14,13 @@
 #include "GlobalNamespace/BeatmapObjectManager.hpp"
 #include "System/Collections/Generic/HashSet_1.hpp"
 #include "System/Action_1.hpp"
-#include "tracks/shared/Vector.h"
+#include "tracks/Vector.h"
 #include "AssociatedData.h"
 
 #include "FakeNoteHelper.h"
 #include "NEHooks.h"
-#include "custom-json-data/shared/CustomBeatmapData.h"
-#include "custom-json-data/shared/VList.h"
+#include "custom-json-data/CustomBeatmapData.h"
+#include "custom-json-data/VList.h"
 
 using namespace GlobalNamespace;
 using namespace UnityEngine;

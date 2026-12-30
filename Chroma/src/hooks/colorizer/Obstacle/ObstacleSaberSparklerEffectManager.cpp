@@ -19,7 +19,7 @@
 
 #include "colorizer/ObstacleColorizer.hpp"
 
-#include "custom-json-data/shared/VList.h"
+#include "custom-json-data/VList.h"
 
 using namespace GlobalNamespace;
 using namespace Chroma;

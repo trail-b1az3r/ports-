@@ -1,4 +1,4 @@
-#include "beatsaber-hook/shared/callback.hpp"
+#include "beatsaber-hook/callback.hpp"
 #pragma once
 
 #include "Chroma.hpp"
@@ -8,7 +8,7 @@
 
 #include "GlobalNamespace/SaberType.hpp"
 
-#include "custom-types/shared/macros.hpp"
+#include "custom-types/macros.hpp"
 
 
 #include <optional>

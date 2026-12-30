@@ -2,7 +2,7 @@
 #include "ChromaConfig.hpp"
 #include "ChromaController.hpp"
 
-#include "beatsaber-hook/shared/utils.hpp"
+#include "beatsaber-hook/utils.hpp"
 #include "ChromaLogger.hpp"
 
 #include "GlobalNamespace/BeatmapCallbacksController.hpp"
@@ -13,11 +13,11 @@
 #include "UnityEngine/WaitForEndOfFrame.hpp"
 #include "UnityEngine/SceneManagement/Scene.hpp" // Include actual header since we use it
 
-#include "custom-types/shared/coroutine.hpp"
+#include "custom-types/coroutine.hpp"
 
-#include "beatsaber-hook/shared/hooking.hpp"
+#include "beatsaber-hook/hooking.hpp"
 
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 
 #include "colorizer/NoteColorizer.hpp"
 #include "colorizer/SaberColorizer.hpp"

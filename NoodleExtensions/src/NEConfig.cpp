@@ -4,8 +4,8 @@
 #include "UnityEngine/UI/LayoutElement.hpp"
 #include "HMUI/ViewController.hpp"
 
-#include "bsml/shared/BSML.hpp"
-#include "bsml/shared/BSML-Lite.hpp"
+#include "bsml/BSML.hpp"
+#include "bsml/BSML-Lite.hpp"
 
 #include <algorithm>
 

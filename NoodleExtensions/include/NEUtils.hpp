@@ -2,7 +2,7 @@
 
 #include <vector>
 
-#include "tracks/shared/Animation/Track.h"
+#include "tracks/Animation/Track.h"
 
 namespace NoodleExtensions {
 

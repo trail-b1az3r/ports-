@@ -3,9 +3,9 @@
 #include "JSONWrapper.h"
 #include "_config.hpp"
 
-#include "custom-types/shared/macros.hpp"
+#include "custom-types/macros.hpp"
 
-#include "beatsaber-hook/shared/rapidjson.hpp"
+#include "beatsaber-hook/rapidjson.hpp"
 
 #include "GlobalNamespace/BeatmapDataItem.hpp"
 #include "System/Collections/Generic/LinkedListNode_1.hpp"

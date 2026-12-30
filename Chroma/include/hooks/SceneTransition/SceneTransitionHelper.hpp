@@ -1,12 +1,12 @@
 #pragma once
 
-#include "custom-json-data/shared/CustomBeatmapData.h"
-#include "custom-json-data/shared/CustomBeatmapSaveDatav3.h"
+#include "custom-json-data/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapSaveDatav3.h"
 
 #include "GlobalNamespace/EnvironmentInfoSO.hpp"
 #include "GlobalNamespace/BeatmapKey.hpp"
 #include "GlobalNamespace/OverrideEnvironmentSettings.hpp"
-#include "songcore/shared/SongLoader/CustomBeatmapLevel.hpp"
+#include "songcore/SongLoader/CustomBeatmapLevel.hpp"
 
 namespace Chroma {
 class SceneTransitionHelper {

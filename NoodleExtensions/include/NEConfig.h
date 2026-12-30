@@ -1,7 +1,7 @@
 #pragma once
-#include "config-utils/shared/config-utils.hpp"
+#include "config-utils/config-utils.hpp"
 
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 
 enum struct MaterialBehaviour { SMART_COLOR = 0, SEMI_BASIC = 1, BASIC = 2 };
 

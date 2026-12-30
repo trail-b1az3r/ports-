@@ -14,8 +14,8 @@
 #include "bindings.h"
 #include "binding_wrappers.hpp"
 
-#include "custom-json-data/shared/CustomBeatmapData.h"
-#include "custom-json-data/shared/CustomEventData.h"
+#include "custom-json-data/CustomBeatmapData.h"
+#include "custom-json-data/CustomEventData.h"
 #include "sv/small_vector.h"
 
 namespace UnityEngine {

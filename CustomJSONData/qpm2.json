@@ -1,0 +1,92 @@
+{
+  "$schema": "https://raw.githubusercontent.com/QuestPackageManager/QPM.Package/refs/heads/main/qpm.schema.json",
+  "configVersion": "2.0.0",
+  "id": "custom-json-data",
+  "version": "0.25.0",
+  "additionalData": {
+    "description": "Custom JSON data support for Beat Saber maps on Quest",
+    "url": "https://github.com/StackDoubleFlow/CustomJSONData"
+  },
+  "workspace": {
+    "scripts": {
+      "build": [
+        "pwsh ./scripts/build.ps1"
+      ],
+      "clean": [
+        "pwsh ./scripts/build.ps1 -clean"
+      ],
+      "copy": [
+        "pwsh ./scripts/copy.ps1"
+      ],
+      "log": [
+        "pwsh ./scripts/copy.ps1 -log"
+      ],
+      "ndk-stack": [
+        "pwsh ./scripts/ndk-stack.ps1"
+      ]
+    },
+    "ndk": "^30.0.16248370",
+    "outBinaries": [
+      "build/libcustom-json-data.so"
+    ],
+    "toolchainOut": "toolchain.json",
+    "cmake": true
+  },
+  "qmod": {
+    "output": "custom-json-data.qmod",
+    "template": "mod.template.json",
+    "searchDirs": [
+      "./build",
+      "./extern/libs"
+    ],
+    "includeFiles": [],
+    "id": "custom-json-data"
+  },
+  "dependencies": {
+    "beatsaber-hook": {
+      "versionRange": "^10.1.0",
+      "qmod": "required"
+    },
+    "bs-cordl": {
+      "versionRange": "^4700.0.0",
+      "qmod": "none"
+    },
+    "custom-types": {
+      "versionRange": "^1.1.1",
+      "qmod": "required"
+    },
+    "paper2_scotland2": {
+      "versionRange": "^4.9.0",
+      "qmod": "required"
+    },
+    "scotland2": {
+      "versionRange": "^0.2.0",
+      "qmod": "none"
+    }
+  },
+  "devDependencies": {
+    "cpp-semver": {
+      "versionRange": "^0.1.3",
+      "qmod": "none"
+    },
+    "flamingo": {
+      "versionRange": "^1.3.4",
+      "qmod": "required"
+    },
+    "sombrero": {
+      "versionRange": "^0.2.0",
+      "qmod": "none"
+    },
+    "songcore": {
+      "versionRange": "^1.4.1",
+      "qmod": "required"
+    }
+  },
+  "dependenciesDirectory": "extern",
+  "sharedDirectory": "shared",
+  "compileOptions": {
+    "cppFlags": [
+      "-DRAPIDJSON_NEON"
+    ]
+  }
+}

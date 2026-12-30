@@ -1,13 +1,13 @@
 #include "NEHooks.h"
 #include "FakeNoteHelper.h"
 
-#include "tracks/shared/Vector.h"
+#include "tracks/Vector.h"
 
-#include "beatsaber-hook/shared/hooking.hpp"
-#include "beatsaber-hook/shared/api.hpp"
-#include "beatsaber-hook/shared/members.hpp"
-#include "beatsaber-hook/shared/types.hpp"
-#include "beatsaber-hook/shared/utils.hpp"
+#include "beatsaber-hook/hooking.hpp"
+#include "beatsaber-hook/api.hpp"
+#include "beatsaber-hook/members.hpp"
+#include "beatsaber-hook/types.hpp"
+#include "beatsaber-hook/utils.hpp"
 
 #include "GlobalNamespace/ObstacleSaberSparkleEffectManager.hpp"
 #include "GlobalNamespace/ObstacleController.hpp"
@@ -19,7 +19,7 @@
 
 #include "UnityEngine/Color.hpp"
 
-#include "custom-json-data/shared/VList.h"
+#include "custom-json-data/VList.h"
 
 using namespace GlobalNamespace;
 using namespace UnityEngine;

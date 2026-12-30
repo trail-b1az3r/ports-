@@ -12,7 +12,7 @@
 #include "Zenject/DiContainer.hpp"
 #include "Zenject/Internal/ZenUtilInternal.hpp"
 
-#include "custom-json-data/shared/VList.h"
+#include "custom-json-data/VList.h"
 
 using namespace Chroma;
 using namespace GlobalNamespace;

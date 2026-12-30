@@ -3,7 +3,7 @@
 #include "GlobalNamespace/ParametricBoxController.hpp"
 
 #include "UnityEngine/Vector3.hpp"
-#include "sombrero/shared/Vector3Utils.hpp"
+#include "sombrero/Vector3Utils.hpp"
 
 #include <unordered_map>
 #include <optional>

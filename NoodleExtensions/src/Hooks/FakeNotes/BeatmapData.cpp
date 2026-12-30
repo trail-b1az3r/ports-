@@ -2,12 +2,12 @@
 
 #include "GlobalNamespace/BeatmapData.hpp"
 #include "NELogger.h"
-#include "beatsaber-hook/shared/hooking.hpp"
+#include "beatsaber-hook/hooking.hpp"
 
 #include "GlobalNamespace/BeatmapDataLoader.hpp"
 #include "GlobalNamespace/BeatmapDataBasicInfo.hpp"
 
-#include "custom-json-data/shared/CustomBeatmapSaveDatav3.h"
+#include "custom-json-data/CustomBeatmapSaveDatav3.h"
 
 #include "NEHooks.h"
 #include "NEJSON.h"
@@ -20,13 +20,13 @@
 #include "BeatmapSaveDataVersion2_6_0AndEarlier/BeatmapSaveData.hpp"
 #include "BeatmapSaveDataVersion2_6_0AndEarlier/NoteData.hpp"
 
-#include "custom-json-data/shared/CustomBeatmapSaveDatav2.h"
-#include "custom-json-data/shared/misc/BeatmapDataLoaderUtils.hpp"
+#include "custom-json-data/CustomBeatmapSaveDatav2.h"
+#include "custom-json-data/misc/BeatmapDataLoaderUtils.hpp"
 
 #include "UnityEngine/JsonUtility.hpp"
 
 #include "Constants.hpp"
-#include "sombrero/shared/linq_functional.hpp"
+#include "sombrero/linq_functional.hpp"
 using namespace System;
 using namespace System::Collections::Generic;
 using namespace GlobalNamespace;

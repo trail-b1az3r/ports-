@@ -1,9 +1,9 @@
-#include "beatsaber-hook/shared/safeptr.hpp"
+#include "beatsaber-hook/safeptr.hpp"
 #pragma once
 
-#include "custom-json-data/shared/CustomBeatmapData.h"
-#include "tracks/shared/Animation/Track.h"
-#include "tracks/shared/AssociatedData.h"
+#include "custom-json-data/CustomBeatmapData.h"
+#include "tracks/Animation/Track.h"
+#include "tracks/AssociatedData.h"
 
 #include "UnityEngine/Material.hpp"
 

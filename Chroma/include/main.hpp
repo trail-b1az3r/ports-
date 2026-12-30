@@ -6,7 +6,7 @@ class ChromaConfig;
 #include <string>
 
 // Only include what's needed in the header
-#include "scotland2/shared/loader.hpp"
+#include "scotland2/loader.hpp"
 
 void setChromaEnv();
 

@@ -8,7 +8,7 @@
 
 #include "GlobalNamespace/ILightWithId.hpp"
 #include "GlobalNamespace/LightWithIdManager.hpp"
-#include "custom-json-data/shared/VList.h"
+#include "custom-json-data/VList.h"
 #include "lighting/LightIDTableManager.hpp"
 
 namespace Chroma {

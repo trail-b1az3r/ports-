@@ -2,12 +2,12 @@
 
 #include "Chroma.hpp"
 
-#include "sombrero/shared/ColorUtils.hpp"
+#include "sombrero/ColorUtils.hpp"
 
-#include "tracks/shared/Animation/PointDefinition.h"
-#include "tracks/shared/Vector.h"
-#include "tracks/shared/Animation/Track.h"
-#include "tracks/shared/Animation/Animation.h"
+#include "tracks/Animation/PointDefinition.h"
+#include "tracks/Vector.h"
+#include "tracks/Animation/Track.h"
+#include "tracks/Animation/Animation.h"
 
 namespace Chroma {
 

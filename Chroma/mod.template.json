@@ -2,18 +2,28 @@
   "_QPVersion": "0.1.1",
   "name": "Chroma",
   "id": "${mod_id}",
+  "modloader": "Scotland2",
   "coverImage": "cover.png",
   "author": "Aeroluna",
   "porter": "FernTheDev, nyamimi~(Kaitlyn), Catsacode, Futurmapper",
   "version": "${version}",
-  "packageId": "com.beatgames.beatsaber",
-  "packageVersion": "1.45.3_30054",
+  "packageId": "${game_id}",
+  "packageVersion": "${game_version}",
   "description": "Colors!",
   "modFiles": [],
   "lateModFiles": [
-    "${binary}"
+    "libchroma.so"
   ],
-  "dependencies": [],
+  "dependencies": [
+    {
+      "id": "custom-json-data",
+      "version": "^0.25.0"
+    },
+    {
+      "id": "tracks",
+      "version": "^2.6.0"
+    }
+  ],
   "libraryFiles": [],
   "fileCopies": [],
   "copyExtensions": []

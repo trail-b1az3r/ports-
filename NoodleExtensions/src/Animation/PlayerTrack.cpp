@@ -1,4 +1,4 @@
-#include "beatsaber-hook/shared/safeptr.hpp"
+#include "beatsaber-hook/safeptr.hpp"
 #include "Animation/PlayerTrack.h"
 #include "Animation/AnimationHelper.h"
 #include "AssociatedData.h"
@@ -19,7 +19,7 @@
 #include "Zenject/DiContainer.hpp"
 
 #include "UnityEngine/Transform.hpp"
-#include "custom-types/shared/delegate.hpp"
+#include "custom-types/delegate.hpp"
 
 using namespace TrackParenting;
 using namespace UnityEngine;

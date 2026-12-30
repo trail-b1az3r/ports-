@@ -2,7 +2,7 @@
 
 #include <string>
 
-#include "custom-types/shared/delegate.hpp"
+#include "custom-types/delegate.hpp"
 
 #include "UnityEngine/Color.hpp"
 
@@ -15,10 +15,10 @@
 #include "lighting/ColorTween.hpp"
 #include "LerpType.hpp"
 
-#include "sombrero/shared/ColorUtils.hpp"
-#include "sombrero/shared/HSBColor.hpp"
-#include "tracks/shared/Animation/Easings.h"
-#include "custom-json-data/shared/CJDLogger.h"
+#include "sombrero/ColorUtils.hpp"
+#include "sombrero/HSBColor.hpp"
+#include "tracks/Animation/Easings.h"
+#include "custom-json-data/CJDLogger.h"
 #include "main.hpp"
 
 namespace GlobalNamespace {

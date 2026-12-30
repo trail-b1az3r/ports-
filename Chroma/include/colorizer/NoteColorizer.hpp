@@ -1,4 +1,4 @@
-#include "beatsaber-hook/shared/callback.hpp"
+#include "beatsaber-hook/callback.hpp"
 #pragma once
 
 #include "UnityEngine/MonoBehaviour.hpp"

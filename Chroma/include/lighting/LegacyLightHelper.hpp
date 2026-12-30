@@ -3,7 +3,7 @@
 #include "GlobalNamespace/BasicBeatmapEventData.hpp"
 
 
-#include "sombrero/shared/ColorUtils.hpp"
+#include "sombrero/ColorUtils.hpp"
 
 #include <unordered_map>
 #include <vector>

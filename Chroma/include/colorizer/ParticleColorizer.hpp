@@ -1,4 +1,4 @@
-#include "beatsaber-hook/shared/safeptr.hpp"
+#include "beatsaber-hook/safeptr.hpp"
 #pragma once
 
 #include <unordered_map>
@@ -8,7 +8,7 @@
 
 #include "colorizer/LightColorizer.hpp"
 #include "lighting/ChromaLightSwitchEventEffect.hpp"
-#include "sombrero/shared/ColorUtils.hpp"
+#include "sombrero/ColorUtils.hpp"
 
 #include "GlobalNamespace/MultipliedColorSO.hpp"
 

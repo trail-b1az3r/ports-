@@ -10,8 +10,8 @@
 #include "colorizer/ParticleColorizer.hpp"
 
 
-#include "custom-types/shared/types.hpp"
-#include "custom-types/shared/macros.hpp"
+#include "custom-types/types.hpp"
+#include "custom-types/macros.hpp"
 
 
 DECLARE_CLASS_CODEGEN(Chroma, ChromaParticleEventController, UnityEngine::MonoBehaviour) {

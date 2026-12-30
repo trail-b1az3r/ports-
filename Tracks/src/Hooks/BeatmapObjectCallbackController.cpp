@@ -1,5 +1,5 @@
 #include "THooks.h"
-#include "beatsaber-hook/shared/hooking.hpp"
+#include "beatsaber-hook/hooking.hpp"
 #include "Animation/CoroutineRunner.hpp"
 
 #include "GlobalNamespace/BeatmapCallbacksController.hpp"

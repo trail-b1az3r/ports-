@@ -1,11 +1,11 @@
-#include "beatsaber-hook/shared/callback.hpp"
+#include "beatsaber-hook/callback.hpp"
 #pragma once
 
 #include "ObjectColorizer.hpp"
 
 #include "UnityEngine/MonoBehaviour.hpp"
 
-#include "custom-types/shared/macros.hpp"
+#include "custom-types/macros.hpp"
 
 #include <optional>
 

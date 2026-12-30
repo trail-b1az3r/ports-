@@ -2,7 +2,7 @@
 
 #include <string_view>
 
-#include "tracks/shared/AssociatedData.h"
+#include "tracks/AssociatedData.h"
 
 namespace NoodleExtensions::Constants {
 using namespace TracksAD::Constants;

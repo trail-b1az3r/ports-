@@ -1,14 +1,14 @@
 #pragma once
 
-#include "custom-types/shared/macros.hpp"
-#include "beatsaber-hook/shared/rapidjson.hpp"
+#include "custom-types/macros.hpp"
+#include "beatsaber-hook/rapidjson.hpp"
 
 #include "CJDLogger.h"
 
 #include <unordered_map>
 #include <any>
 
-#include "songcore/shared/CustomJSONData.hpp"
+#include "songcore/CustomJSONData.hpp"
 #include "LowLevelUtils.hpp"
 
 DECLARE_CLASS_CODEGEN(CustomJSONData, DocumentWrapper, Il2CppObject) {

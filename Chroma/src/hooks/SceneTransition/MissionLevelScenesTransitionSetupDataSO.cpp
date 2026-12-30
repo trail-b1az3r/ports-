@@ -5,8 +5,8 @@
 #include "GlobalNamespace/PlayerSpecificSettings.hpp"
 #include "GlobalNamespace/BeatmapLevel.hpp"
 #include "System/ValueTuple_3.hpp"
-#include "custom-json-data/shared/CustomBeatmapData.h"
-#include "beatsaber-hook/shared/hooking.hpp"
+#include "custom-json-data/CustomBeatmapData.h"
+#include "beatsaber-hook/hooking.hpp"
 #include "Chroma.hpp"
 #include "hooks/SceneTransition/SceneTransitionHelper.hpp"
 

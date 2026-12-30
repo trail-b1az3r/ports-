@@ -4,8 +4,8 @@
 #include "Animation/Animation.h"
 #include "TLogger.h"
 
-#include "sombrero/shared/Vector3Utils.hpp"
-#include "sombrero/shared/QuaternionUtils.hpp"
+#include "sombrero/Vector3Utils.hpp"
+#include "sombrero/QuaternionUtils.hpp"
 
 using namespace Tracks;
 

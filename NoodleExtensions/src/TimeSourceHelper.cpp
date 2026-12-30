@@ -1,4 +1,4 @@
-#include "tracks/shared/TimeSourceHelper.h"
+#include "tracks/TimeSourceHelper.h"
 #include "GlobalNamespace/AudioTimeSyncController.hpp"
 
 using namespace GlobalNamespace;

@@ -18,7 +18,7 @@
 #include "GlobalNamespace/NoteController.hpp"
 #include "GlobalNamespace/ColorManager.hpp"
 
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 
 #include "hooks/colorizer/Note/ColorManager.hpp"
 

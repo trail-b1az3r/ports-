@@ -1,14 +1,14 @@
-#include "beatsaber-hook/shared/safeptr.hpp"
+#include "beatsaber-hook/safeptr.hpp"
 #include "Animation/Events.h"
 #include "NEHooks.h"
 #include "NECaches.h"
 #include "NELogger.h"
 #include "Zenject/DiContainer.hpp"
-#include "custom-json-data/shared/CJDLogger.h"
-#include "songcore/shared/SongCore.hpp"
+#include "custom-json-data/CJDLogger.h"
+#include "songcore/SongCore.hpp"
 
-#include "scotland2/shared/loader.hpp"
-#include "scotland2/shared/modloader.h"
+#include "scotland2/loader.hpp"
+#include "scotland2/modloader.h"
 
 float NECaches::noteJumpStartBeatOffset;
 float NECaches::numberOfLines;

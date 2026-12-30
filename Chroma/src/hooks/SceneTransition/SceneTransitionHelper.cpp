@@ -14,9 +14,9 @@
 
 #include "utils/ChromaUtils.hpp"
 
-#include "sombrero/shared/linq_functional.hpp"
+#include "sombrero/linq_functional.hpp"
 
-#include "paper2_scotland2/shared/string_convert.hpp"
+#include "paper2_scotland2/string_convert.hpp"
 
 using namespace CustomJSONData;
 using namespace Chroma;

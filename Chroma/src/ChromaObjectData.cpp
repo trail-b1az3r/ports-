@@ -1,10 +1,10 @@
 #include "ChromaObjectData.hpp"
 
 // Third-party includes
-#include "custom-json-data/shared/CustomBeatmapData.h"
-#include "tracks/shared/Animation/Animation.h"
-#include "tracks/shared/AssociatedData.h"
-#include "beatsaber-hook/shared/rapidjson.hpp"
+#include "custom-json-data/CustomBeatmapData.h"
+#include "tracks/Animation/Animation.h"
+#include "tracks/AssociatedData.h"
+#include "beatsaber-hook/rapidjson.hpp"
 
 // Game includes
 #include "GlobalNamespace/BeatmapData.hpp"

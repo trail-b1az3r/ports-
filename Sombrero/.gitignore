@@ -1,0 +1,3 @@
+extern/
+toolchain.json
+*.qpkg

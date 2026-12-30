@@ -2,8 +2,8 @@
 
 Funny maps go brrr
 
-Use `qpm-rust s build` to build
-Same goes for `qpm-rust s copy` and `qpm-rust s qmod`
+Use `qpm2 s build` to build and `qpm2 qmod zip` to make the qmod.
+Same goes for `qpm2 s copy`.
 
 ## Credits
 

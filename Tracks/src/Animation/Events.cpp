@@ -1,4 +1,4 @@
-#include "beatsaber-hook/shared/hooking.hpp"
+#include "beatsaber-hook/hooking.hpp"
 
 #include "GlobalNamespace/BeatmapCallbacksController.hpp"
 #include "GlobalNamespace/BeatmapData.hpp"
@@ -8,11 +8,11 @@
 
 #include "UnityEngine/Resources.hpp"
 
-#include "beatsaber-hook/shared/hooking.hpp"
+#include "beatsaber-hook/hooking.hpp"
 #include "bindings.h"
-#include "custom-json-data/shared/CustomEventData.h"
-#include "custom-json-data/shared/CustomBeatmapData.h"
-#include "custom-types/shared/register.hpp"
+#include "custom-json-data/CustomEventData.h"
+#include "custom-json-data/CustomBeatmapData.h"
+#include "custom-types/register.hpp"
 
 #include "Animation/Easings.h"
 #include "Animation/Events.h"

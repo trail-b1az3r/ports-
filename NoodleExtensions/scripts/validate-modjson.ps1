@@ -2,7 +2,7 @@
 
 $mod = "./mod.json"
 $modTemplate = "./mod.template.json"
-$qpmShared = "./qpm.shared.json"
+$qpmShared = "./qpm2.shared.json"
 
 if (Test-Path -Path $modTemplate) {
     $update = -not (Test-Path -Path $mod)
@@ -16,7 +16,7 @@ if (Test-Path -Path $modTemplate) {
     }
 
     if ($update) {
-        & qpm qmod manifest
+        & qpm2 qmod manifest
         if ($LASTEXITCODE -ne 0) {
             exit $LASTEXITCODE
         }

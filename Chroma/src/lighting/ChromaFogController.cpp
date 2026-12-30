@@ -7,7 +7,7 @@
 #include "UnityEngine/Color.hpp"
 #include "UnityEngine/GameObject.hpp"
 #include "UnityEngine/Resources.hpp"
-#include "tracks/shared/Animation/Animation.h"
+#include "tracks/Animation/Animation.h"
 
 DEFINE_TYPE(Chroma, ChromaFogController);
 

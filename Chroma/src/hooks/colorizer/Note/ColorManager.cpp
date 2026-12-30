@@ -12,7 +12,7 @@
 #include "GlobalNamespace/ColorExtensions.hpp"
 #include "GlobalNamespace/ColorManager.hpp"
 
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 
 #include "colorizer/NoteColorizer.hpp"
 #include "colorizer/BombColorizer.hpp"

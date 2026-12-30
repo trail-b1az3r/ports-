@@ -1,7 +1,7 @@
 #pragma once
 
-#include "beatsaber-hook/shared/utils.hpp"
-#include "beatsaber-hook/shared/hooking.hpp"
+#include "beatsaber-hook/utils.hpp"
+#include "beatsaber-hook/hooking.hpp"
 #include "CJDLogger.h"
 
 namespace CustomJSONData {

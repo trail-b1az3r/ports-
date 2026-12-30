@@ -1,6 +1,6 @@
 #include "hooks/LightSwitchEventEffect.hpp"
 #include "lighting/ChromaGradientController.hpp"
-#include "tracks/shared/StaticHolders.hpp"
+#include "tracks/StaticHolders.hpp"
 
 #include "GlobalNamespace/BeatmapObjectSpawnController.hpp"
 #include "GlobalNamespace/BeatmapCallbacksController.hpp"

@@ -1,9 +1,9 @@
 #include "VariableMovementHelper.hpp"
-#include "beatsaber-hook/shared/hooking.hpp"
-#include "beatsaber-hook/shared/api.hpp"
-#include "beatsaber-hook/shared/members.hpp"
-#include "beatsaber-hook/shared/types.hpp"
-#include "beatsaber-hook/shared/utils.hpp"
+#include "beatsaber-hook/hooking.hpp"
+#include "beatsaber-hook/api.hpp"
+#include "beatsaber-hook/members.hpp"
+#include "beatsaber-hook/types.hpp"
+#include "beatsaber-hook/utils.hpp"
 
 #include "GlobalNamespace/Easing.hpp"
 #include "GlobalNamespace/NoteJump.hpp"
@@ -14,7 +14,7 @@
 
 #include "Animation/AnimationHelper.h"
 #include "NEHooks.h"
-#include "tracks/shared/TimeSourceHelper.h"
+#include "tracks/TimeSourceHelper.h"
 
 using namespace GlobalNamespace;
 using namespace UnityEngine;

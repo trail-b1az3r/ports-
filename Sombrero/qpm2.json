@@ -1,0 +1,30 @@
+{
+  "configVersion": "2.0.0",
+  "id": "sombrero",
+  "version": "0.2.0",
+  "additionalData": {
+    "description": "Header-only vector, color and LINQ helpers",
+    "license": "LGPL-2.1",
+    "url": "https://github.com/Fernthedev/Sombrero-quest"
+  },
+  "workspace": {
+    "scripts": {},
+    "ndk": "^30.0.16248370",
+    "outBinaries": [],
+    "toolchainOut": "toolchain.json",
+    "cmake": false
+  },
+  "dependencies": {
+    "beatsaber-hook": {
+      "versionRange": "^10.1.0",
+      "qmod": "required"
+    },
+    "bs-cordl": {
+      "versionRange": "^4700.0.0",
+      "qmod": "none"
+    }
+  },
+  "devDependencies": {},
+  "dependenciesDirectory": "extern",
+  "sharedDirectory": "shared"
+}

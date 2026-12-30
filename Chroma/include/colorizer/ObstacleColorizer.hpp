@@ -1,4 +1,4 @@
-#include "beatsaber-hook/shared/callback.hpp"
+#include "beatsaber-hook/callback.hpp"
 #pragma once
 
 #include "main.hpp"
@@ -15,7 +15,7 @@
 #include <optional>
 #include <unordered_map>
 
-#include "custom-types/shared/macros.hpp"
+#include "custom-types/macros.hpp"
 
 namespace GlobalNamespace {
 class ParametricBoxFrameController;

@@ -1,13 +1,13 @@
-#include "beatsaber-hook/shared/safeptr.hpp"
-#include "beatsaber-hook/shared/callback.hpp"
+#include "beatsaber-hook/safeptr.hpp"
+#include "beatsaber-hook/callback.hpp"
 #pragma once
 #include <vector>
 #include <string>
 #include <optional>
 #include <unordered_map>
 
-#include "custom-types/shared/types.hpp"
-#include "custom-types/shared/macros.hpp"
+#include "custom-types/types.hpp"
+#include "custom-types/macros.hpp"
 
 #include "UnityEngine/Color.hpp"
 
@@ -16,8 +16,8 @@
 #include "ChromaController.hpp"
 #include "ColorTween.hpp"
 
-#include "sombrero/shared/ColorUtils.hpp"
-#include "tracks/shared/Animation/Easings.h"
+#include "sombrero/ColorUtils.hpp"
+#include "tracks/Animation/Easings.h"
 #include "main.hpp"
 
 namespace Chroma {

@@ -17,10 +17,10 @@
 #include "colorizer/BombColorizer.hpp"
 #include "utils/ChromaUtils.hpp"
 
-#include "beatsaber-hook/shared/api.hpp"
-#include "beatsaber-hook/shared/members.hpp"
-#include "beatsaber-hook/shared/types.hpp"
-#include "beatsaber-hook/shared/utils.hpp"
+#include "beatsaber-hook/api.hpp"
+#include "beatsaber-hook/members.hpp"
+#include "beatsaber-hook/types.hpp"
+#include "beatsaber-hook/utils.hpp"
 
 using namespace GlobalNamespace;
 using namespace UnityEngine;

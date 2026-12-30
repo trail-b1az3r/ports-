@@ -4,8 +4,8 @@
 
 #include "environment_enhancements/GameObjectInfo.hpp"
 
-#include "sombrero/shared/Vector3Utils.hpp"
-#include "sombrero/shared/QuaternionUtils.hpp"
+#include "sombrero/Vector3Utils.hpp"
+#include "sombrero/QuaternionUtils.hpp"
 
 namespace UnityEngine {
 class Transform;

@@ -14,8 +14,6 @@ if ($clean.IsPresent)
     }
 }
 
-$NDKPath = Get-Content $PSScriptRoot/ndkpath.txt
-
 if (($clean.IsPresent) -or (-not (Test-Path -Path "build")))
 {
     $out = new-item -Path build -ItemType Directory
@@ -26,4 +24,6 @@ if (($clean.IsPresent) -or (-not (Test-Path -Path "build")))
 $buildType = if ($release.IsPresent) { "RelWithDebInfo" } else { "Debug" }
 
 & cmake -B build -G "Ninja" -DCMAKE_BUILD_TYPE="$buildType" .
-& cmake --build ./build 
+if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+& cmake --build ./build
+exit $LASTEXITCODE

@@ -1,6 +1,6 @@
 #pragma once
 
-#include "beatsaber-hook/shared/rapidjson.hpp"
+#include "beatsaber-hook/rapidjson.hpp"
 
 #include "GameObjectInfo.hpp"
 #include "ComponentData.hpp"

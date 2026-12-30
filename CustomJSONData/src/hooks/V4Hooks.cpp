@@ -24,15 +24,15 @@
 #include "UnityEngine/JsonUtility.hpp"
 #include "System/String.hpp"
 
-#include "beatsaber-hook/shared/listw.hpp"
-#include "beatsaber-hook/shared/hooking.hpp"
-#include "beatsaber-hook/shared/rapidjson.hpp"
+#include "beatsaber-hook/listw.hpp"
+#include "beatsaber-hook/hooking.hpp"
+#include "beatsaber-hook/rapidjson.hpp"
 // for rapidjson error parsing
-#include "beatsaber-hook/shared/rapidjson/include/rapidjson/error/en.h"
+#include "beatsaber-hook/rapidjson/include/rapidjson/error/en.h"
 
-#include "cpp-semver/shared/cpp-semver.hpp"
-#include "paper2_scotland2/shared/Profiler.hpp"
-#include "custom-types/shared/register.hpp"
+#include "cpp-semver/cpp-semver.hpp"
+#include "paper2_scotland2/Profiler.hpp"
+#include "custom-types/register.hpp"
 
 #include "CustomBeatmapData.h"
 #include "misc/BeatmapFieldUtils.hpp"

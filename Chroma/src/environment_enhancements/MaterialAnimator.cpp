@@ -1,6 +1,6 @@
 #include "environment_enhancements/MaterialAnimator.hpp"
 #include "environment_enhancements/MaterialsManager.hpp"
-#include "sombrero/shared/FastColor.hpp"
+#include "sombrero/FastColor.hpp"
 #include "AnimationHelper.hpp"
 
 DEFINE_TYPE(Chroma, MaterialAnimator)

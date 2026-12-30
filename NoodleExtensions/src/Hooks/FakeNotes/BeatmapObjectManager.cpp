@@ -1,9 +1,9 @@
-#include "beatsaber-hook/shared/byref.hpp"
-#include "beatsaber-hook/shared/api.hpp"
-#include "beatsaber-hook/shared/members.hpp"
-#include "beatsaber-hook/shared/types.hpp"
-#include "beatsaber-hook/shared/utils.hpp"
-#include "beatsaber-hook/shared/hooking.hpp"
+#include "beatsaber-hook/byref.hpp"
+#include "beatsaber-hook/api.hpp"
+#include "beatsaber-hook/members.hpp"
+#include "beatsaber-hook/types.hpp"
+#include "beatsaber-hook/utils.hpp"
+#include "beatsaber-hook/hooking.hpp"
 
 #include "GlobalNamespace/NoteCutCoreEffectsSpawner.hpp"
 #include "GlobalNamespace/BeatmapObjectManager.hpp"
@@ -12,7 +12,7 @@
 
 #include "FakeNoteHelper.h"
 #include "NEHooks.h"
-#include "custom-json-data/shared/CustomBeatmapData.h"
+#include "custom-json-data/CustomBeatmapData.h"
 
 using namespace GlobalNamespace;
 

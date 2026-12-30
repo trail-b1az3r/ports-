@@ -13,7 +13,7 @@
 #include "ChromaEvents.hpp"
 #include "ChromaObjectData.hpp"
 
-#include "songcore/shared/SongCore.hpp"
+#include "songcore/SongCore.hpp"
 
 using namespace GlobalNamespace;
 using namespace Chroma;

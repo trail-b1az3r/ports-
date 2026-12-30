@@ -50,7 +50,7 @@ if ($LASTEXITCODE -ne 0) {
 if ($LASTEXITCODE -ne 0) {
     exit $LASTEXITCODE
 }
-& qpm qmod manifest
+& qpm2 qmod manifest
 $modJson = Get-Content "./mod.json" -Raw | ConvertFrom-Json
 
 $modFiles = $modJson.lateModFiles

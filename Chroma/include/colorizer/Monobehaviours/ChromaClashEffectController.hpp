@@ -7,10 +7,10 @@
 #include "GlobalNamespace/ColorManager.hpp"
 #include "GlobalNamespace/SaberType.hpp"
 
-#include "sombrero/shared/ColorUtils.hpp"
+#include "sombrero/ColorUtils.hpp"
 
 
-#include "custom-types/shared/macros.hpp"
+#include "custom-types/macros.hpp"
 
 
 DECLARE_CLASS_CODEGEN(Chroma, ChromaClashEffectController, UnityEngine::MonoBehaviour) {

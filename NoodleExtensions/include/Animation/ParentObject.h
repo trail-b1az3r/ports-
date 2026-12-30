@@ -1,10 +1,10 @@
 #pragma once
-#include "tracks/shared/Animation/Track.h"
+#include "tracks/Animation/Track.h"
 #include "UnityEngine/Transform.hpp"
 #include "UnityEngine/MonoBehaviour.hpp"
-#include "custom-types/shared/macros.hpp"
+#include "custom-types/macros.hpp"
 #include "NELogger.h"
-#include "tracks/shared/Vector.h"
+#include "tracks/Vector.h"
 
 #include "AssociatedData.h"
 

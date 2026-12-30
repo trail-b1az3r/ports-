@@ -12,7 +12,7 @@ class SaberColorizer;
 
 
 
-#include "custom-types/shared/macros.hpp"
+#include "custom-types/macros.hpp"
 
 DECLARE_CLASS_CODEGEN(Chroma, ChromaSaberController, UnityEngine::MonoBehaviour) {
 private:
